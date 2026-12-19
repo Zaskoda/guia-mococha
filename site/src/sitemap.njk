@@ -1,0 +1,19 @@
+---
+permalink: /sitemap.xml
+layout: false
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+{%- for k, r in routes %}{% if k != "search" %}
+{%- for l in ["es", "en"] %}
+  <url>
+    <loc>{{ r[l] | abs }}</loc>
+    <lastmod>{{ buildDate }}</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="{{ r.es | abs }}"/>
+    <xhtml:link rel="alternate" hreflang="en" href="{{ r.en | abs }}"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="{{ r.es | abs }}"/>
+  </url>
+{%- endfor %}
+{%- endif %}{% endfor %}
+</urlset>

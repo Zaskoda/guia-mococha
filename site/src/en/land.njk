@@ -1,0 +1,70 @@
+---
+key: realestate
+title: "Land, homes and developments"
+navTitle: "Land and developments"
+description: "Property growth in Mocochá: housing developments and presale lots, price ranges, where to see homes and land for sale, and what to check before buying (ejido land, title deeds, farms)."
+lead: "Mérida is growing this way. In a few years the land around Mocochá has filled with presale lots. A record of what is being advertised, and what to check before you sign."
+icon: pin
+card: hacienda-entrada
+wide: true
+blurb: "New developments, prices and what to check before you buy."
+---
+<div class="note note--warn">
+  <p><strong>This is not legal or investment advice.</strong> The details of each development come from its own advertising, with the date we saw them. We have not visited or legally reviewed any of them, and appearing here is not a recommendation.</p>
+</div>
+
+<h2>What is happening</h2>
+<p>The municipality went from about 3,070 to 3,430 people between 2010 and 2020 (up 11.7%), and that was before the wave of lot sales. Today everything is on offer, from rural hectares to gated estates with a clubhouse, and there are newly paved streets with pavements and street lighting. {% tbd "Where those streets are and which developments they serve." %}</p>
+
+<ul class="facts">
+  <li><strong>MX$200–250</strong><span>per m² for rural hectares (listings, 2026)</span></li>
+  <li><strong>~MX$970</strong><span>per m² for lots with amenities</span></li>
+  <li><strong>up to MX$2,300</strong><span>per m² for urbanised lots</span></li>
+</ul>
+<p>These are asking prices in Mexican pesos, seen during 2026; not sale prices.</p>
+
+<h2>Development tracker</h2>
+<ul class="dir">
+{%- for d in developments %}
+<li data-type="service">
+  <span class="type">{{ d.status | t(lang) }}</span>
+  <h3>{{ d.name | t(lang) }}</h3>
+  <p><strong>{{ d.where | t(lang) }}.</strong>{% if d.dev %} Developer: {{ d.dev }}.{% endif %}</p>
+  <p>{{ d.facts | t(lang) }}</p>
+  <p class="meta">Seen: {{ d.seen }}{% if d.url %} · <a href="{{ d.url }}" rel="noopener nofollow">listing</a>{% endif %}</p>
+</li>
+{%- endfor %}
+</ul>
+<p>{% tbd "Map location, construction progress and dated photos for each development." %} If you live next to one, <a href="{{ 'about#corregir' | href }}">tell us how it's going</a>.</p>
+
+<h2>Where to see property for sale</h2>
+<ul>
+  <li><strong>Portals carrying agency listings</strong> (Pincali, Inmuebles24, Lamudi, Vivanuncios): listings with an “EB-” code come from EasyBroker, the system agencies use. Start with <a href="https://www.pincali.com/" rel="noopener">Pincali</a> and search for “Mocochá”.</li>
+  <li><strong>Local agencies</strong> with properties in the municipality.</li>
+  <li><strong>Facebook Marketplace:</strong> useful for getting a feel, but prices, categories and locations are unreliable, and the same plot appears several times under different town names.</li>
+</ul>
+
+<h2>Before you buy</h2>
+<h3>1. Is it private property or ejido land?</h3>
+<p>This is the question that matters most. Much of the land around the towns is <strong>ejido</strong> land: it belongs to the community and cannot be freely sold or mortgaged. A parcel can only be deeded as private property if the ejido assembly has granted <strong>dominio pleno</strong> (full ownership) and that has been registered. In Yucatán such conversions grew 133% between 2010 and 2024.</p>
+<ul>
+  <li>Ask for the <strong>escritura pública</strong> (public deed) recorded in the Public Property Registry. A “cesión de derechos” or a “constancia ejidal” is not a deed.</li>
+  <li>A <strong>notario</strong> of your choosing (not the seller's) should check the title, the seller's identity, that there are no liens, and the permitted land use.</li>
+  <li>Without a deed there is no mortgage and no certainty, and reselling is hard.</li>
+</ul>
+<h3>2. What is around it?</h3>
+<ul>
+  <li><strong>Poultry and pig farms.</strong> There are several in the region; smell and flies travel a long way depending on the wind. Look at the area on satellite imagery (long parallel sheds) and visit at different times of day. {% tbd "The locations of farms near Mocochá." %}</li>
+  <li><strong>Actual services:</strong> “semi-urbanised” can mean a white road and nothing else. Ask about power, water, internet, and who maintains the streets.</li>
+  <li><strong>Access:</strong> make sure the access road is public or has a right of way in writing.</li>
+</ul>
+<h3>3. Presales</h3>
+<ul>
+  <li>Check that the development has its municipal and environmental permits and that the land is already in the seller's name.</li>
+  <li>Delivery dates slip. Read what the contract says happens if they miss them.</li>
+  <li>The amenities in the rendering (lake, clubhouse) don't exist until they exist.</li>
+</ul>
+<h3>4. If you are a foreigner</h3>
+<p>Mocochá is inland, outside the restricted coastal strip, so in principle a foreigner can hold title directly without a bank trust (<em>fideicomiso</em>). {% tbd "Confirm this with a notario: we have no official source to cite." %}</p>
+<h3>5. After you buy</h3>
+<p><strong>Predial</strong> (property tax) is paid every year at the Palacio Municipal. Keep the receipts: you'll be asked for them when you sell. More in <a href="{{ 'wheredoi#predial' | href }}">Where do I…?</a></p>

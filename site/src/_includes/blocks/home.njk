@@ -1,0 +1,115 @@
+{%- from "macros.njk" import pageCard -%}
+<section class="hero">
+  <div class="wrap hero__in">
+    <div>
+      <p class="hero__kicker">{{ h.kicker }}</p>
+      <h1>{{ h.h1 | safe }}</h1>
+      <p class="hero__lead">{{ h.lead }}</p>
+      <div class="hero__cta">
+        <a class="btn btn--ink" href="#visita">{{ h.cta1 }}</a>
+        <a class="btn btn--ghost" href="{{ 'living' | href(lang) }}">{{ h.cta2 }}</a>
+      </div>
+      <ul class="hero__facts">
+        {%- for f in h.facts %}<li><strong>{{ f[0] }}</strong>{{ f[1] }}</li>{% endfor %}
+      </ul>
+    </div>
+    <div class="hero__art">
+      <svg class="hero__bird" viewBox="0 0 120 80" aria-hidden="true"><path d="M8 62 44 44l10 10z" fill="#23508f"/><path d="M40 6c14 6 22 20 24 34L46 44z" fill="#1a8f9c"/><path d="M52 12c8 6 12 16 13 27l-9 3z" fill="#7cc4e4"/><ellipse cx="60" cy="48" rx="20" ry="10" transform="rotate(-18 60 48)" fill="#23508f"/><ellipse cx="62" cy="51" rx="11" ry="5" transform="rotate(-18 62 51)" fill="#9fd0ee"/><circle cx="82" cy="36" r="8.500" fill="#b33a2b"/><circle cx="84" cy="34.500" r="1.400" fill="#2a2420"/><path d="M89 33l28-6-27 10z" fill="#2a2420"/></svg>
+      <div class="archframe">{% img "listones-plaza", "(min-width: 860px) 430px, 78vw", "", true %}</div>
+    </div>
+  </div>
+  <div class="tileband" aria-hidden="true"></div>
+</section>
+
+<section class="band" aria-labelledby="donde">
+  <div class="wrap">
+    <div class="finder">
+      <div>
+        <h2 id="donde">{{ h.finderTitle }}</h2>
+        <p>{{ h.finderText }}</p>
+      </div>
+      <ul class="finder__list">
+        {%- for q in tasks %}{% if loop.index <= 6 %}
+        <li><a href="{{ ('wheredoi#' + q.id) | href(lang) }}">{% icon q.icon %}{{ q.chip | t(lang) }}</a></li>
+        {%- endif %}{% endfor %}
+        <li><a class="is-more" href="{{ 'wheredoi' | href(lang) }}">{{ h.finderMore }} {% icon "arrow" %}</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band band--tint" id="visita" aria-labelledby="empieza">
+  <div class="wrap">
+    <div class="band__head"><h2 id="empieza">{{ h.startTitle }}</h2><p>{{ h.startText }}</p></div>
+    <ul class="cards cards--3">
+      {%- for a in h.audiences %}
+      <li><article class="card" data-s="{{ a.s }}">
+        <div class="card__img">{% img a.img, "(min-width: 900px) 360px, 100vw" %}</div>
+        <div class="card__body">
+          <p class="card__kicker">{{ a.kicker }}</p>
+          <h3>{{ a.title }}</h3>
+          <p>{{ a.text }}</p>
+          <ul class="chips" style="margin-top:.7rem;position:relative;z-index:1">
+            {%- for l in a.links %}<li><a href="{{ l[0] | href(lang) }}">{{ l[1] }}</a></li>{% endfor %}
+          </ul>
+        </div>
+      </article></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="conoce">
+  <div class="wrap">
+    <div class="iconrow" aria-hidden="true">{% icon "henequen" %}{% icon "church" %}{% icon "bird" %}{% icon "chimney" %}{% icon "arch" %}{% icon "cenote" %}</div>
+    <div class="band__head"><h2 id="conoce">{{ h.discoverTitle }}</h2><a href="{{ 'discover' | href(lang) }}">{{ h.discoverAll }} →</a></div>
+    <ul class="cards">
+      {%- for k in ["church","history","haciendas","nature","trails","horses","family","daytrips"] %}
+      {{ pageCard(k, lang, collections.all, routes, { kicker: ui.sectionName[routes[k].section] | t(lang) }) }}
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="band band--tint" aria-labelledby="ano">
+  <div class="wrap split split--wide-photo">
+    <div class="split__photo">{% img "hanal-pixan", "(min-width: 800px) 560px, 100vw" %}</div>
+    <div>
+      <p class="kicker" style="color:var(--red)">{{ ui.nav.calendar | t(lang) }}</p>
+      <h2 id="ano" class="mt0">{{ h.yearTitle }}</h2>
+      <p>{{ h.yearText }}</p>
+      <ul class="events" style="gap:.6rem">
+        {%- for e in events %}{% if e.big or e.id == "carnaval" or e.id == "patrias" %}
+        <li class="event" data-months="{{ e.months | join(' ') }}" style="padding:.8rem 1rem;grid-template-columns:7.500rem 1fr"><div class="event__when">{{ e.when | t(lang) }}</div><div><strong>{{ e.name | t(lang) }}</strong></div></li>
+        {%- endif %}{% endfor %}
+      </ul>
+      <p><a class="btn btn--accent" style="--accent:var(--red)" href="{{ 'calendar' | href(lang) }}">{{ h.yearCta }}</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="fotos">
+  <div class="wrap">
+    <div class="band__head"><h2 id="fotos">{{ h.photosTitle }}</h2><a href="{{ 'photos' | href(lang) }}">{{ h.photosAll }} →</a></div>
+    <div class="photostrip">
+      {%- for id in ["camino-palmas","jarana-pareja","monte-atardecer","cabalgata-camino"] %}
+      <a href="{{ 'photos' | href(lang) }}">{% img id, "(min-width: 700px) 270px, 50vw" %}</a>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band band--tint" aria-labelledby="ayuda">
+  <div class="wrap cols2">
+    <div>
+      <h2 id="ayuda" class="mt0">{{ h.helpTitle }}</h2>
+      <p>{{ h.helpText }}</p>
+      <p><a class="btn btn--ink" href="{{ 'about#corregir' | href(lang) }}">{{ h.helpCta }}</a></p>
+    </div>
+    <div>
+      <h3 class="mt0">{{ h.linksTitle }}</h3>
+      <p>{{ h.linksText }}</p>
+      <p><a href="{{ 'links' | href(lang) }}">{{ h.linksCta }} →</a> · <a href="{{ 'map' | href(lang) }}">{{ ui.sectionName.map | t(lang) }} →</a></p>
+    </div>
+  </div>
+</section>

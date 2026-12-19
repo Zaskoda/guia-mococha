@@ -1,0 +1,27 @@
+// Day trips and nearby places. Coordinates are approximate town/site centres (OpenStreetMap).
+// Straight-line distance from the plaza is computed at build time; `drive` is a rough estimate to re-measure.
+export default [
+  { id: "baca", kind: "town", lat: 21.1110, lon: -89.3999, drive: { es: "~10 min", en: "~10 min" }, lp: "e",
+    name: "Baca", why: { es: "El pueblo vecino: iglesia color terracota, La Casa de los Lotos (jardines de loto y cocina tailandesa vegana) y paseos a caballo en Hacienda Zamná.", en: "The next town over: a terracotta-coloured church, La Casa de los Lotos (lotus gardens and vegan Thai food) and horse rides at Hacienda Zamná." } },
+  { id: "conkal", kind: "town", lat: 21.0736, lon: -89.5206, drive: { es: "~15 min", en: "~15 min" }, lp: "s",
+    name: "Conkal", why: { es: "Bancos, oficina de CFE y más comercio; exconvento franciscano del siglo XVI del que Mocochá fue visita.", en: "Banks, the CFE office and more shops; a 16th-century Franciscan monastery of which Mocochá was once a visita." } },
+  { id: "motul", kind: "town", lat: 21.0953, lon: -89.2836, drive: { es: "~25 min", en: "~25 min" }, lp: "e",
+    name: "Motul", why: { es: "Pueblo Mágico y cuna de los huevos motuleños: desayuno en el mercado, exconvento y cenote Sambulá.", en: "A Pueblo Mágico and the home of huevos motuleños: breakfast in the market, the old monastery and Sambulá cenote." } },
+  { id: "dzibilchaltun", kind: "ruin", lat: 21.0910, lon: -89.5970, drive: { es: "~35 min", en: "~35 min" }, photo: "dzibilchaltun", lp: "w",
+    name: "Dzibilchaltún", why: { es: "Ciudad maya con el Templo de las Siete Muñecas, capilla abierta de 1592 y el cenote Xlacah. Abre todos los días desde las 8:00. Según reportes, el cenote está cerrado al nado desde 2022: confirma antes de ir.", en: "A Maya city with the Temple of the Seven Dolls, an open chapel from 1592 and Xlacah cenote. Open daily from 8 am. The cenote has reportedly been closed to swimming since 2022: check before you go." },
+    url: "https://lugares.inah.gob.mx/en/node/5743" },
+  { id: "ake", kind: "ruin", lat: 20.9480, lon: -89.3010, drive: { es: "~40 min", en: "~40 min" }, photo: "ake", lp: "e",
+    name: "Aké", why: { es: "Ruinas mayas de enormes columnas dentro de una hacienda henequenera que todavía desfibra. Casi sin visitantes.", en: "Maya ruins with massive columns inside a henequen hacienda that still processes fibre. Hardly any visitors." } },
+  { id: "merida", kind: "town", lat: 20.9670, lon: -89.6237, drive: { es: "~40 min", en: "~40 min" }, lp: "w",
+    name: { es: "Mérida (centro)", en: "Mérida (centre)" }, why: { es: "La capital: museos, mercados, hospitales, trámites. El periférico queda a unos 16 km.", en: "The state capital: museums, markets, hospitals, paperwork. The ring road is about 16 km away." } },
+  { id: "progreso", kind: "coast", lat: 21.2820, lon: -89.6630, drive: { es: "~45 min", en: "~45 min" }, photo: "progreso", lp: "w",
+    name: "Progreso", why: { es: "La playa de siempre: malecón, mariscos y un muelle que se pierde en el mar.", en: "The classic beach: a seafront promenade, seafood and a pier that runs out of sight into the sea." } },
+  { id: "telchac", kind: "coast", lat: 21.3410, lon: -89.2630, drive: { es: "~50 min", en: "~50 min" }, lp: "e",
+    name: "Telchac Puerto", why: { es: "Playa tranquila rumbo al oriente; de camino, las ruinas de Xcambó y las charcas rosadas con flamencos.", en: "A quiet beach to the east; on the way, the Xcambó ruins and pink salt pools with flamingos." } },
+  { id: "xcambo", kind: "ruin", lat: 21.3140, lon: -89.3540, drive: { es: "~50 min", en: "~50 min" }, lp: "w",
+    name: "Xcambó", why: { es: "Pequeño puerto salinero maya entre manglar, con una capilla católica construida sobre una pirámide.", en: "A small Maya salt-trading port among mangroves, with a Catholic chapel built on top of a pyramid." } },
+  { id: "izamal", kind: "town", lat: 20.9333, lon: -89.0178, drive: { es: "~1 h", en: "~1 h" }, photo: "izamal", lp: "e",
+    name: "Izamal", why: { es: "La ciudad amarilla: convento con uno de los atrios más grandes de América y pirámides entre las casas.", en: "The yellow city: a monastery with one of the largest atriums in the Americas, and pyramids among the houses." } },
+  { id: "cuzama", kind: "nature", lat: 20.7400, lon: -89.3170, drive: { es: "~1 h 15", en: "~1 h 15" }, lp: "e",
+    name: { es: "Cenotes de Cuzamá y Homún", en: "Cuzamá and Homún cenotes" }, why: { es: "El anillo de cenotes: decenas de pozas para nadar, muchas con escaleras y salvavidas. Lleva efectivo.", en: "The ring of cenotes: dozens of swimming holes, many with stairs and life jackets. Bring cash." } },
+];

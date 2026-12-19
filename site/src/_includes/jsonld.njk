@@ -1,0 +1,39 @@
+{%- if key %}
+{%- set crumbs = [] %}
+{%- for k in (key | trail) %}
+  {%- set crumbs = (crumbs.push({ "@type": "ListItem", "position": loop.index, "name": (ui.nav.home | t(lang)) if k == "home" else (collections.all | ptitle(k, lang)), "item": (routes[k][lang] | abs) }), crumbs) %}
+{%- endfor %}
+<script type="application/ld+json">{{ { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": crumbs } | jsonld | safe }}</script>
+{%- set geo = { "@type": "GeoCoordinates", "latitude": site.plaza.lat, "longitude": site.plaza.lon } %}
+{%- set addr = { "@type": "PostalAddress", "addressLocality": "Mocochá", "addressRegion": "Yucatán", "postalCode": "97454", "addressCountry": "MX" } %}
+{%- if key == "home" %}
+<script type="application/ld+json">{{ { "@context": "https://schema.org", "@graph": [
+  { "@type": "WebSite", "@id": site.url + "/#website", "url": site.url + "/", "name": site.name, "inLanguage": ["es-MX", "en"], "description": description,
+    "potentialAction": { "@type": "SearchAction", "target": (routes.search[lang] | abs) + "?q={search_term_string}", "query-input": "required name=search_term_string" } },
+  { "@type": ["TouristDestination", "City"], "@id": site.url + "/#mococha", "name": "Mocochá", "alternateName": "Mococha", "description": description, "url": canonical,
+    "geo": geo, "address": addr, "containedInPlace": { "@type": "State", "name": "Yucatán" }, "image": ("/assets/img/listones-plaza.jpg" | abs),
+    "sameAs": ["https://es.wikipedia.org/wiki/Mococh%C3%A1", "https://www.openstreetmap.org/relation/6431691"],
+    "touristType": ["Families", "Cultural tourism", "Rural tourism"] }
+] } | jsonld | safe }}</script>
+{%- elif key == "church" %}
+<script type="application/ld+json">{{ { "@context": "https://schema.org", "@type": ["CatholicChurch", "LandmarksOrHistoricalBuildings"], "name": "Parroquia y exconvento de Nuestra Señora de la Asunción" if lang == "es" else "Church and former convent of Our Lady of the Assumption", "description": description, "url": canonical,
+  "geo": { "@type": "GeoCoordinates", "latitude": 21.10651, "longitude": -89.45225 }, "address": addr, "image": ("/assets/img/iglesia-2018.jpg" | abs), "isAccessibleForFree": true } | jsonld | safe }}</script>
+{%- elif key == "fiesta" %}
+<script type="application/ld+json">{{ { "@context": "https://schema.org", "@type": "Festival", "name": "Fiesta tradicional de Mocochá en honor a Nuestra Señora de la Asunción" if lang == "es" else "Mocochá traditional fiesta in honour of Our Lady of the Assumption", "description": description, "url": canonical,
+  "startDate": ("" | nextAug15), "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "isAccessibleForFree": true,
+  "image": ("/assets/img/listones-plaza.jpg" | abs),
+  "location": { "@type": "Place", "name": "Plaza principal de Mocochá", "geo": geo, "address": addr } } | jsonld | safe }}</script>
+{%- elif key == "daytrips" %}
+{%- set items = [] %}
+{%- for d in trips %}{% if d.lat %}
+  {%- set items = (items.push({ "@type": "ListItem", "position": loop.index, "item": { "@type": "TouristAttraction", "name": d.name | t(lang), "description": d.why | t(lang), "geo": { "@type": "GeoCoordinates", "latitude": d.lat, "longitude": d.lon } } }), items) %}
+{%- endif %}{% endfor %}
+<script type="application/ld+json">{{ { "@context": "https://schema.org", "@type": "ItemList", "name": title, "itemListElement": items } | jsonld | safe }}</script>
+{%- elif key == "wheredoi" %}
+{%- set qa = [] %}
+{%- for q in tasks %}
+  {%- set qa = (qa.push({ "@type": "Question", "name": q.q | t(lang), "acceptedAnswer": { "@type": "Answer", "text": q.short | t(lang) } }), qa) %}
+{%- endfor %}
+<script type="application/ld+json">{{ { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": qa } | jsonld | safe }}</script>
+{%- endif %}
+{%- endif %}

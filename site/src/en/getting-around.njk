@@ -1,0 +1,49 @@
+---
+key: transport
+title: "Getting around: bus, taxi, car and distances"
+navTitle: "Getting around"
+description: "Getting to and around Mocochá: Mérida–Motul buses, taxis and ride apps, driving directions, and distances from the plaza to Mérida, the airport, Conkal, Motul and the coast."
+lead: "With a car, everything is close. Without one it can be done, with the hourly bus and some patience."
+icon: bus
+card: jinete-camino
+wide: true
+blurb: "The bus to Mérida and Motul, taxis and apps, driving and distances."
+---
+<h2 class="mt0">By bus</h2>
+<p>Mocochá is on the Mérida–Motul road, and buses on that route stop in the centre. Travel aggregators show them leaving roughly <strong>every hour</strong>, every day; the full Mérida–Motul run takes about 1 h 10 min and costs between MX$35 and MX$60.</p>
+<ul>
+  <li>{% tbd "The exact location of the stop in Mocochá." %}</li>
+  <li>{% tbd "The fare to Mérida and to Motul, and the first and last departures." %}</li>
+  <li>{% tbd "The bus line and its Mérida terminal. Aggregators mention Autobuses del Noreste and its city-centre terminal." %}</li>
+</ul>
+<p>The bus takes cash. You flag it down by hand and pay as you board.</p>
+
+<h2>Taxis, mototaxis and apps</h2>
+<ul>
+  <li><strong>Within town:</strong> as in almost every town in the area, mototaxis and tricycle taxis, cheap and cash only. {% tbd "Where to find them and what they charge." %}</li>
+  <li><strong>Uber and DiDi</strong> operate in Mérida and will bring you out here without trouble. Getting one <em>from</em> Mocochá is another story. {% tbd "Whether drivers really come out to the town, and whether inDrive works." %}</li>
+  <li><strong>A driver you trust:</strong> what people actually do is keep the number of one or two taxi drivers and book them ahead, especially for the airport or late at night. {% tbd "A taxi rank, or drivers who would like to be listed." %}</li>
+</ul>
+
+<h2>By car</h2>
+<p>From Mérida: the ring road (<em>periférico</em>), the <strong>Cholul</strong> exit and then the <strong>Mérida–Motul</strong> road, toll-free, through Conkal. From the coast you come in via Chicxulub Pueblo or Baca.</p>
+<ul>
+  <li><strong>Speed bumps (<em>topes</em>).</strong> In every town, and sometimes unpainted. Go slowly at night.</li>
+  <li><strong>On the road</strong> there are cyclists, motorbikes, tricycle taxis, horses and dogs. In the rains, new potholes.</li>
+  <li><strong>Fuel:</strong> {% tbd "The nearest petrol station." %}</li>
+</ul>
+
+<h2>Distances from the plaza</h2>
+<p>The first column is the <strong>straight-line</strong> distance, calculated from the plaza with OpenStreetMap coordinates. The second is the road distance a neighbour measured <em>from the edge of town</em>, where we have it. They all still need measuring from the plaza.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Destination</th><th>Straight line</th><th>By road</th><th>By car</th></tr></thead>
+<tbody>
+{%- set road = {"conkal":"~9 km","merida":"~23 km","baca":"","motul":""} %}
+{%- for d in trips %}
+<tr><td><strong>{{ d.name | t(lang) }}</strong></td><td>{{ d | km | round(0) }} km</td><td>{{ road[d.id] or "—" }}</td><td>{{ d.drive | t(lang) }}</td></tr>
+{%- endfor %}
+<tr><td><strong>Mérida ring road</strong></td><td>—</td><td>~16 km</td><td>~20 min</td></tr>
+<tr><td><strong>Costco and Sam's (north Mérida)</strong></td><td>—</td><td>~24 km</td><td>~30 min</td></tr>
+<tr><td><strong>Mérida airport</strong></td><td>{{ {"lat":20.937,"lon":-89.6577} | km | round(0) }} km</td><td>~33 km</td><td>~45 min</td></tr>
+</tbody></table></div>
+<p>Times are estimates without traffic. At rush hour, getting into Mérida via the ring road can add 20 minutes.</p>

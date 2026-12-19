@@ -1,0 +1,70 @@
+---
+key: realestate
+title: "Terrenos, casas y desarrollos"
+navTitle: "Terrenos y desarrollos"
+description: "Crecimiento inmobiliario en Mocochá: fraccionamientos y lotes en preventa, rangos de precio, dónde ver casas y terrenos en venta, y qué revisar antes de comprar (ejido, escritura, granjas)."
+lead: "Mérida crece hacia acá. En pocos años los alrededores de Mocochá se han llenado de lotes en preventa. Un registro de lo que se anuncia, y lo que hay que revisar antes de firmar."
+icon: pin
+card: hacienda-entrada
+wide: true
+blurb: "Fraccionamientos nuevos, precios y qué revisar antes de comprar."
+---
+<div class="note note--warn">
+  <p><strong>Esto no es asesoría legal ni de inversión.</strong> Los datos de cada desarrollo salen de sus propios anuncios, con la fecha en que los vimos. No hemos visitado ni revisado legalmente ninguno, y aparecer aquí no es una recomendación.</p>
+</div>
+
+<h2>Qué está pasando</h2>
+<p>El municipio pasó de unos 3,070 a 3,430 habitantes entre 2010 y 2020 (11.7 % más), y eso fue antes de la ola de lotificación. Hoy se anuncian desde hectáreas rústicas hasta privadas con casa club, y hay calles nuevas pavimentadas con banquetas y alumbrado. {% tbd "Dónde están esas calles y a qué desarrollos sirven." %}</p>
+
+<ul class="facts">
+  <li><strong>$200–250</strong><span>por m² en hectáreas rústicas (anuncios, 2026)</span></li>
+  <li><strong>~$970</strong><span>por m² en lotes con amenidades</span></li>
+  <li><strong>hasta $2,300</strong><span>por m² en lotes urbanizados</span></li>
+</ul>
+<p>Son precios de anuncio en pesos mexicanos, vistos durante 2026; no precios de cierre.</p>
+
+<h2>Registro de desarrollos</h2>
+<ul class="dir">
+{%- for d in developments %}
+<li data-type="service">
+  <span class="type">{{ d.status | t(lang) }}</span>
+  <h3>{{ d.name | t(lang) }}</h3>
+  <p><strong>{{ d.where | t(lang) }}.</strong>{% if d.dev %} Desarrolla: {{ d.dev }}.{% endif %}</p>
+  <p>{{ d.facts | t(lang) }}</p>
+  <p class="meta">Visto: {{ d.seen }}{% if d.url %} · <a href="{{ d.url }}" rel="noopener nofollow">anuncio</a>{% endif %}</p>
+</li>
+{%- endfor %}
+</ul>
+<p>{% tbd "Ubicación en el mapa, avance de obra y fotos con fecha de cada desarrollo." %} Si vives junto a uno, <a href="{{ 'about#corregir' | href }}">cuéntanos cómo va</a>.</p>
+
+<h2>Dónde ver propiedades en venta</h2>
+<ul>
+  <li><strong>Portales con fichas de inmobiliarias</strong> (Pincali, Inmuebles24, Lamudi, Vivanuncios): los anuncios con clave «EB-» vienen del sistema EasyBroker que usan las agencias. Empieza por <a href="https://www.pincali.com/" rel="noopener">Pincali</a> y busca «Mocochá».</li>
+  <li><strong>Agencias locales</strong> con propiedades en el municipio.</li>
+  <li><strong>Facebook Marketplace:</strong> sirve para enterarse, pero los precios, las categorías y las ubicaciones son poco confiables, y el mismo terreno aparece varias veces con nombres de pueblos distintos.</li>
+</ul>
+
+<h2>Antes de comprar</h2>
+<h3>1. ¿Es propiedad privada o ejido?</h3>
+<p>Es la pregunta que más importa. Buena parte de la tierra alrededor de los pueblos es <strong>ejidal</strong>: pertenece a la comunidad y no se puede vender ni hipotecar libremente. Una parcela solo puede escriturarse como propiedad privada si la asamblea ejidal le otorgó el <strong>dominio pleno</strong> y se inscribió. En Yucatán esas conversiones crecieron 133 % entre 2010 y 2024.</p>
+<ul>
+  <li>Pide la <strong>escritura pública</strong> inscrita en el Registro Público de la Propiedad. Una «cesión de derechos» o una «constancia ejidal» no es una escritura.</li>
+  <li>Un <strong>notario</strong> de tu elección (no el del vendedor) debe revisar el título, la identidad del vendedor, que no haya gravámenes y el uso de suelo.</li>
+  <li>Sin escritura no hay crédito ni certeza, y es difícil revender.</li>
+</ul>
+<h3>2. ¿Qué hay alrededor?</h3>
+<ul>
+  <li><strong>Granjas avícolas y porcícolas.</strong> Hay varias en la región; el olor y las moscas llegan lejos según el viento. Mira la zona en imagen de satélite (naves largas y paralelas) y visítala a distintas horas. {% tbd "Ubicación de las granjas cercanas a Mocochá." %}</li>
+  <li><strong>Servicios reales:</strong> «semiurbanizado» puede querer decir un camino blanco y nada más. Pregunta por luz, agua, internet y quién mantiene las calles.</li>
+  <li><strong>Acceso:</strong> que el camino de entrada sea público o tenga servidumbre de paso por escrito.</li>
+</ul>
+<h3>3. Preventas</h3>
+<ul>
+  <li>Verifica que el desarrollo tenga permisos municipales y ambientales y que la tierra ya esté a nombre de quien vende.</li>
+  <li>Las fechas de entrega se recorren. Lee qué dice el contrato si no cumplen.</li>
+  <li>Las amenidades del render (lago, casa club) no existen hasta que existen.</li>
+</ul>
+<h3>4. Si eres extranjero</h3>
+<p>Mocochá está tierra adentro, fuera de la franja costera restringida, así que en principio un extranjero puede tener escritura a su nombre sin fideicomiso bancario. {% tbd "Confírmalo con un notario: no tenemos una fuente oficial para citar." %}</p>
+<h3>5. Después de comprar</h3>
+<p>El <strong>predial</strong> se paga cada año en el Palacio Municipal. Guarda los recibos: te los pedirán al vender. Más en <a href="{{ 'wheredoi#predial' | href }}">¿Dónde…?</a></p>

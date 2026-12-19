@@ -1,0 +1,471 @@
+{
+ "_readme": "One entry per published image. 'src' is a file in photos-src/. 'crop' is optional, fractions of the original {x,y,w,h}. 'people': true marks photos with identifiable people (see NOTES.md, question 4). Run `npm run images` after editing.",
+ "images": [
+  {
+   "id": "listones-plaza",
+   "src": "koda/mococha-sign-wide-1434.webp",
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 1,
+    "h": 0.8
+   },
+   "credit": "coleccion",
+   "alt": {
+    "es": "Listones de colores que salen de un poste adornado con flores sobre la plaza de Mocochá durante la fiesta tradicional",
+    "en": "Coloured ribbons fanning out from a flower-topped pole over Mocochá's plaza during the traditional fiesta"
+   }
+  },
+  {
+   "id": "listones-cielo",
+   "src": "koda/mococha-sign-1600.webp",
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 1,
+    "h": 0.62
+   },
+   "credit": "coleccion",
+   "alt": {
+    "es": "Listones de colores contra el cielo azul, vistos desde abajo",
+    "en": "Coloured fiesta ribbons against a blue sky, seen from below"
+   }
+  },
+  {
+   "id": "hanal-pixan",
+   "src": "koda/mococha-dia-muertos-1600.webp",
+   "crop": {
+    "x": 0,
+    "y": 0.03,
+    "w": 1,
+    "h": 0.94
+   },
+   "credit": "coleccion",
+   "alt": {
+    "es": "La plaza de noche adornada para Hanal Pixán: guirnaldas de flores naranjas, una catrina y pacas con cempasúchil frente al exconvento",
+    "en": "The plaza at night dressed for Hanal Pixán: orange flower garlands, a catrina figure and hay bales with marigolds in front of the former convent"
+   }
+  },
+  {
+   "id": "monte-atardecer",
+   "src": "koda/merida-horizon-1600.webp",
+   "credit": "coleccion",
+   "alt": {
+    "es": "Vista aérea del monte verde al atardecer, con algunas casas entre los árboles y Mérida en el horizonte",
+    "en": "Aerial view of the green monte at sunset, a few houses among the trees and Mérida on the horizon"
+   }
+  },
+  {
+   "id": "letras",
+   "src": "koda/897437440_1146415234435237_1638298008687639173_n.jpeg",
+   "credit": "coleccion",
+   "people": true,
+   "alt": {
+    "es": "Las letras monumentales de Mocochá, de piedra sin pintar, con una mujer de terno bordado al centro y el exconvento detrás",
+    "en": "Mocochá's monumental letters in bare limestone, a woman in an embroidered terno standing among them and the former convent behind"
+   }
+  },
+  {
+   "id": "parque-dron",
+   "src": "koda/490463825_691421259934639_5056966753429661681_n.jpg",
+   "credit": "coleccion",
+   "alt": {
+    "es": "Vista aérea del parque infantil con velaria blanca junto al palacio municipal de arcos amarillos",
+    "en": "Aerial view of the playground with its white shade sail beside the yellow-arched town hall"
+   }
+  },
+  {
+   "id": "palacio-noche",
+   "src": "koda/813372181_2589936591447003_1947746242180771384_n.jpeg",
+   "credit": "coleccion",
+   "people": true,
+   "alt": {
+    "es": "El palacio municipal amarillo de noche, bajo banderines verde, blanco y rojo, con un charro floreando la reata frente al escenario",
+    "en": "The yellow town hall at night under green, white and red bunting, a charro spinning a rope in front of the stage"
+   }
+  },
+  {
+   "id": "cabalgata-camino",
+   "src": "koda/783288279_1412363100819819_4947857113575173947_n.jpeg",
+   "crop": {
+    "x": 0,
+    "y": 0.12,
+    "w": 1,
+    "h": 0.88
+   },
+   "credit": "coleccion",
+   "people": true,
+   "alt": {
+    "es": "Jinetes en cabalgata por un camino blanco entre el monte",
+    "en": "Riders on a cabalgata along a white road through the monte"
+   }
+  },
+  {
+   "id": "cabalgata-blanco",
+   "src": "koda/783508731_1298481175546302_2636750383958209038_n.jpeg",
+   "crop": {
+    "x": 0,
+    "y": 0.1,
+    "w": 1,
+    "h": 0.9
+   },
+   "credit": "coleccion",
+   "people": true,
+   "alt": {
+    "es": "Un jinete con sombrero en un caballo blanco encabeza una fila de jinetes por un camino de terracería",
+    "en": "A rider in a hat on a white horse leads a line of riders down a dirt road"
+   }
+  },
+  {
+   "id": "jinetes-monte",
+   "src": "koda/782144642_1406280611450532_2825364042657579433_n.jpeg",
+   "credit": "coleccion",
+   "people": true,
+   "alt": {
+    "es": "Dos jinetes con sombrero en un caballo oscuro, con el monte verde de fondo",
+    "en": "Two riders in hats on a dark horse with the green monte behind them"
+   }
+  },
+  {
+   "id": "jinete-camino",
+   "src": "koda/horse-1600.webp",
+   "credit": "coleccion",
+   "alt": {
+    "es": "Un jinete en caballo blanco pasa por un camino blanco, visto entre los árboles",
+    "en": "A rider on a white horse passing along a white road, seen through the trees"
+   }
+  },
+  {
+   "id": "pony",
+   "src": "koda/mococha-horse-1600.webp",
+   "credit": "coleccion",
+   "alt": {
+    "es": "Un poni blanco ensillado en un corral",
+    "en": "A saddled white pony in a corral"
+   }
+  },
+  {
+   "id": "ruedo-dron",
+   "src": "koda/ranch-ring-1600.webp",
+   "credit": "coleccion",
+   "alt": {
+    "es": "Vista aérea de un ruedo circular de arena rodeado de palmas y gente",
+    "en": "Aerial view of a round sand riding ring surrounded by palms and spectators"
+   }
+  },
+  {
+   "id": "camino-palmas",
+   "src": "koda/dog-walk-path-1327.webp",
+   "credit": "coleccion",
+   "alt": {
+    "es": "Camino de tierra roja entre palmas de huano y monte, con dos perros adelante",
+    "en": "A red-earth track between huano palms and monte, two dogs up ahead"
+   }
+  },
+  {
+   "id": "camino-atardecer",
+   "src": "koda/dog-walk-track-1600.webp",
+   "credit": "coleccion",
+   "alt": {
+    "es": "Camino pedregoso al atardecer junto a una albarrada de piedra y un techo de huano",
+    "en": "A stony track at sunset beside a dry-stone wall and a palm-thatch roof"
+   }
+  },
+  {
+   "id": "mercado",
+   "src": "koda/mococha-market-1600.webp",
+   "credit": "coleccion",
+   "people": true,
+   "alt": {
+    "es": "Puestos con toldos amarillos y gente comprando en una feria en la plaza",
+    "en": "Stalls under yellow awnings and people shopping at a fair in the plaza"
+   }
+  },
+  {
+   "id": "jarana-escenario",
+   "src": "koda/mococha-dancers-1600.webp",
+   "credit": "coleccion",
+   "people": true,
+   "alt": {
+    "es": "Grupo de jaraneros con ternos bordados y guayaberas blancas bailando en un escenario al aire libre",
+    "en": "A jarana troupe in embroidered ternos and white guayaberas dancing on an outdoor stage"
+   }
+  },
+  {
+   "id": "jarana-pareja",
+   "src": "koda/mococha-dancers-2-1600.webp",
+   "credit": "coleccion",
+   "people": true,
+   "alt": {
+    "es": "Una pareja baila jarana: ella de terno bordado, él de blanco con sombrero, ante el público en la plaza",
+    "en": "A couple dancing jarana, she in an embroidered terno and he in white with a hat, before the crowd in the plaza"
+   }
+  },
+  {
+   "id": "vaqueria-noche",
+   "src": "koda/893938748_1147122927697801_7918337237646926543_n.jpeg",
+   "credit": "coleccion",
+   "people": true,
+   "alt": {
+    "es": "Jaraneros en fila sobre un escenario iluminado de azul durante una vaquería nocturna",
+    "en": "Jarana dancers lined up on a blue-lit stage during a night-time vaquería"
+   }
+  },
+  {
+   "id": "carnaval-comparsa",
+   "src": "koda/900496390_1149489534127807_501361753036662405_n.jpeg",
+   "credit": "coleccion",
+   "people": true,
+   "alt": {
+    "es": "Comparsa de carnaval por la calle, con dos zanqueros vestidos de arlequín al frente",
+    "en": "A carnival troupe coming down the street led by two stilt walkers dressed as harlequins"
+   }
+  },
+  {
+   "id": "carnaval-noche",
+   "src": "koda/900565179_1149571194119641_6084572594908875303_n.jpeg",
+   "credit": "coleccion",
+   "people": true,
+   "alt": {
+    "es": "Comparsa de carnaval posando de noche frente a una gran máscara de jaguar de colores",
+    "en": "A carnival troupe posing at night in front of a huge multicoloured jaguar mask"
+   }
+  },
+  {
+   "id": "ganado",
+   "src": "koda/897282319_1146767481066679_2233198835437102748_n.jpeg",
+   "credit": "coleccion",
+   "alt": {
+    "es": "Ganado cebú en un corral al atardecer",
+    "en": "Zebu cattle in a corral at sunset"
+   }
+  },
+  {
+   "id": "iglesia-antigua",
+   "src": "koda/Mococha-01-1-web.webp",
+   "credit": "archivo",
+   "alt": {
+    "es": "Fotografía antigua en blanco y negro de la iglesia de Mocochá, con sus dos espadañas de tres cuerpos",
+    "en": "Old black-and-white photograph of Mocochá's church with its two three-tiered bell gables"
+   }
+  },
+  {
+   "id": "retablo",
+   "src": "koda/inside-church.jpeg",
+   "credit": "coleccion",
+   "alt": {
+    "es": "Interior de la iglesia: el retablo mayor dorado al fondo de la nave blanca",
+    "en": "Inside the church: the gilded main altarpiece at the end of the white nave"
+   }
+  },
+  {
+   "id": "atardecer-espadanas",
+   "src": "koda/542756773_798230115920419_5037411177894355300_n.jpg",
+   "crop": {
+    "x": 0.08,
+    "y": 0,
+    "w": 0.64,
+    "h": 1
+   },
+   "credit": "coleccion",
+   "alt": {
+    "es": "Las espadañas de la iglesia recortadas contra un atardecer dorado sobre el monte",
+    "en": "The church's bell gables silhouetted against a golden sunset over the monte"
+   }
+  },
+  {
+   "id": "hamacas",
+   "src": "koda/772194143_1608043020993008_9175929951261381663_n.jpeg",
+   "crop": {
+    "x": 0,
+    "y": 0.25,
+    "w": 1,
+    "h": 0.6
+   },
+   "credit": "coleccion",
+   "people": true,
+   "alt": {
+    "es": "Hamacas tejidas de colores en un puesto de artesanías",
+    "en": "Brightly coloured woven hammocks at a craft stall"
+   }
+  },
+  {
+   "id": "domo",
+   "src": "koda/884529117_1143007234776037_5093316764156022314_n.jpeg",
+   "credit": "coleccion",
+   "people": true,
+   "alt": {
+    "es": "Clase de activación física de noche bajo el domo de la cancha",
+    "en": "An evening exercise class under the roof of the sports court"
+   }
+  },
+  {
+   "id": "iglesia-2018",
+   "src": "web/commons-iglesia-2018.jpg",
+   "crop": {
+    "x": 0.1,
+    "y": 0.08,
+    "w": 0.8,
+    "h": 0.72
+   },
+   "credit": "commons-iglesia-2018",
+   "alt": {
+    "es": "Fachada de la iglesia de Mocochá vista desde la explanada, con sus dos espadañas (2018)",
+    "en": "Front of Mocochá's church seen across the forecourt, with its two bell gables (2018)"
+   }
+  },
+  {
+   "id": "hacienda-chimenea",
+   "src": "web/commons-hacienda-01.jpg",
+   "crop": {
+    "x": 0,
+    "y": 0.12,
+    "w": 1,
+    "h": 0.8
+   },
+   "credit": "commons-hacienda-01",
+   "alt": {
+    "es": "Chimenea y edificios de la antigua hacienda de Mocochá detrás de una albarrada encalada (2012)",
+    "en": "Chimney and buildings of the old Mocochá hacienda behind a whitewashed dry-stone wall (2012)"
+   }
+  },
+  {
+   "id": "hacienda-casa",
+   "src": "web/commons-hacienda-02.jpg",
+   "crop": {
+    "x": 0,
+    "y": 0.1,
+    "w": 1,
+    "h": 0.85
+   },
+   "credit": "commons-hacienda-02",
+   "alt": {
+    "es": "Casa de máquinas de ladrillo rojo y chimenea de la antigua hacienda de Mocochá (2012)",
+    "en": "Red-brick machine house and chimney of the old Mocochá hacienda (2012)"
+   }
+  },
+  {
+   "id": "ake",
+   "src": "web/commons-ake.jpg",
+   "credit": "commons-ake",
+   "alt": {
+    "es": "Plataformas de piedra de las ruinas mayas de Aké entre pasto y árboles",
+    "en": "Stone platforms of the Maya ruins of Aké among grass and trees"
+   }
+  },
+  {
+   "id": "progreso",
+   "src": "web/commons-progreso.jpg",
+   "crop": {
+    "x": 0,
+    "y": 0.2,
+    "w": 1,
+    "h": 0.7
+   },
+   "credit": "commons-progreso",
+   "alt": {
+    "es": "El mar turquesa de Progreso con el muelle al fondo",
+    "en": "The turquoise sea at Progreso with the pier in the distance"
+   }
+  },
+  {
+   "id": "toh",
+   "src": "web/commons-toh.jpg",
+   "crop": {
+    "x": 0,
+    "y": 0.02,
+    "w": 1,
+    "h": 0.8
+   },
+   "credit": "commons-toh",
+   "alt": {
+    "es": "Un toh o momoto cejiazul posado en una rama, con su larga cola terminada en raquetas",
+    "en": "A toh, or turquoise-browed motmot, perched on a branch with its long racket-tipped tail"
+   }
+  },
+  {
+   "id": "henequen-1926",
+   "src": "web/commons-henequen-1926.jpg",
+   "crop": {
+    "x": 0.115,
+    "y": 0.07,
+    "w": 0.375,
+    "h": 0.8
+   },
+   "credit": "commons-henequen-1926",
+   "alt": {
+    "es": "Fotografía de 1926 de un plantel de henequén en Yucatán, con hileras de agaves hasta el horizonte",
+    "en": "1926 photograph of a henequen plantation in Yucatán, rows of agave running to the horizon"
+   }
+  },
+  {
+   "id": "dzibilchaltun",
+   "src": "web/commons-dzibilchaltun.jpg",
+   "credit": "commons-dzibilchaltun",
+   "alt": {
+    "es": "Plataformas de piedra escalonadas en la zona arqueológica de Dzibilchaltún",
+    "en": "Stepped stone platforms at the Dzibilchaltún archaeological site"
+   }
+  },
+  {
+   "id": "izamal",
+   "src": "web/commons-izamal2.jpg",
+   "credit": "commons-izamal2",
+   "alt": {
+    "es": "Los arcos amarillos del convento de Izamal con una calesa al frente",
+    "en": "The yellow arches of Izamal's convent with a horse-drawn calesa in front"
+   }
+  },
+  {
+   "id": "coati",
+   "src": "web/commons-coati.jpg",
+   "credit": "commons-coati",
+   "alt": {
+    "es": "Dos coatíes o tejones buscando comida entre la hojarasca",
+    "en": "Two white-nosed coatis foraging in leaf litter"
+   }
+  },
+  {
+   "id": "iguana",
+   "src": "web/commons-iguana.jpg",
+   "credit": "commons-iguana",
+   "alt": {
+    "es": "Una iguana rayada o tolok asoleándose sobre una piedra",
+    "en": "A black spiny-tailed iguana, or tolok, basking on a rock"
+   }
+  },
+  {
+   "id": "colibri",
+   "src": "web/commons-colibri.jpg",
+   "credit": "commons-colibri",
+   "alt": {
+    "es": "Un colibrí canelo posado en una rama delgada",
+    "en": "A cinnamon hummingbird perched on a thin stem"
+   }
+  },
+  {
+   "id": "hacienda-entrada",
+   "src": "web/commons-hacienda-03.jpg",
+   "credit": "commons-hacienda-03",
+   "alt": {
+    "es": "Entrada de la antigua hacienda de Mocochá: pilares rojos, albarradas encaladas y la casa principal al fondo (2012)",
+    "en": "Entrance to the old Mocochá hacienda: red gateposts, whitewashed walls and the main house beyond (2012)"
+   }
+  },
+  {
+   "id": "iglesia-2012",
+   "src": "web/commons-iglesia-06.jpg",
+   "crop": {
+    "x": 0.1,
+    "y": 0.1,
+    "w": 0.8,
+    "h": 0.75
+   },
+   "credit": "commons-iglesia-06",
+   "alt": {
+    "es": "La iglesia de Mocochá pintada de amarillo con puertas rojas, en 2012",
+    "en": "Mocochá's church painted yellow with red doors, in 2012"
+   }
+  }
+ ]
+}

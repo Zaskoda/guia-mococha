@@ -1,0 +1,45 @@
+---
+key: daytrips
+title: "Day trips from Mocochá"
+navTitle: "Day trips"
+description: "Day trips from Mocochá: Baca, Motul, Dzibilchaltún, Aké, Izamal, Progreso, Telchac, Xcambó and the Cuzamá and Homún cenotes, with distances from the plaza."
+lead: "Mocochá is in the middle of everything. In under an hour you can be at Maya ruins, in a Pueblo Mágico, in a cenote or with your feet in the sea."
+hero: ake
+card: progreso
+wide: true
+icon: pin
+blurb: "Ruins, towns, cenotes and beach less than an hour away."
+---
+<h2 class="mt0">How far everything is</h2>
+<p>Each ring is 10 km in a straight line from the plaza. By road it is always more; the times in the list are approximate, by car and without traffic.</p>
+{% rings trips, "Map of straight-line distances from Mocochá to nearby day trips", "GULF OF MEXICO" %}
+
+<h2>The trips</h2>
+<ul class="dir">
+{%- for d in trips %}
+<li data-type="{{ 'trip' if d.kind == 'coast' or d.kind == 'nature' else ('landmark' if d.kind == 'ruin' else 'town') }}">
+  {%- if d.photo %}<div style="margin:-1rem -1.15rem .8rem -1.15rem;border-radius:0 12px 0 0;overflow:hidden">{% img d.photo, "(min-width: 700px) 340px, 100vw" %}</div>{% endif %}
+  <span class="type">{{ {"town":"Town","ruin":"Archaeological site","coast":"Beach","nature":"Cenotes"}[d.kind] }}</span>
+  <h3>{{ d.name | t(lang) }}</h3>
+  <p>{{ d.why | t(lang) }}</p>
+  <p class="meta">{{ d | km | round(0) }} {{ ui.straight | t(lang) }} · by car {{ d.drive | t(lang) }}{% if d.url %} · <a href="{{ d.url }}" rel="noopener">official site</a>{% endif %}</p>
+</li>
+{%- endfor %}
+</ul>
+
+<h2>Three good days out</h2>
+<h3>Ruins without crowds and a yellow town</h3>
+<p>Leave early for <strong>Aké</strong>, where Maya columns share the grounds with a henequen mill that is still working. Go on to <strong>Izamal</strong> for lunch and a climb up the Kinich Kakmó pyramid, and come back through Tixkokob, the hammock town.</p>
+<h3>The neighbours: Baca and Motul</h3>
+<p>Have <strong>huevos motuleños</strong> for breakfast in Motul's market, take a dip in the cenote in the centre and, on the way back, stop in <strong>Baca</strong>: La Casa de los Lotos opens Tuesday to Sunday, roughly 9 to 4 (confirm before you go).</p>
+<h3>The emerald coast</h3>
+<p>Through Baca and Dzemul you reach <strong>Xcambó</strong> and the salt ponds, where there are usually flamingos. Seafood in <strong>Telchac Puerto</strong>, and home with the sun in your eyes.</p>
+
+<div class="note">
+  <h3>Before you leave</h3>
+  <ul>
+    <li><strong>Archaeological sites:</strong> INAH charges a federal entry fee (MX$105 at Dzibilchaltún in 2026) and the state charges another to non-Yucatecans. On Sundays the federal fee is waived for Mexicans and foreign residents.</li>
+    <li><strong>Cenotes:</strong> shower before going in, with no sunscreen or repellent on, and bring cash.</li>
+    <li><strong>Fuel and cash:</strong> leave with a full tank and banknotes; small towns have no ATM.</li>
+  </ul>
+</div>

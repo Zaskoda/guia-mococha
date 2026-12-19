@@ -1,0 +1,41 @@
+---
+key: name
+title: "The name: what does Mocochá mean?"
+navTitle: "The name"
+description: "Mocochá comes from Yucatec Maya: “reflection of the knot in the water” or, more freely, “water of the hole”. The parts of the word, and the Maya names of neighbouring towns."
+lead: "Mocochá is a Yucatec Maya word. Its most repeated translation is “reflection of the knot in the water”; the easiest to picture is “water of the hole”."
+icon: cenote
+card: atardecer-espadanas
+blurb: "“Reflection of the knot in the water” or “water of the hole”: readings of the name, and Maya place names nearby."
+---
+<h2>The parts of the word</h2>
+<dl class="kv">
+  <dt><em>moc</em> / <em>mok’</em></dt><dd>knot, tie</dd>
+  <dt><em>och</em></dt><dd>shadow, reflection</dd>
+  <dt><em>a</em> / <em>ha’</em></dt><dd>water</dd>
+</dl>
+<p>From those three pieces Mexico's Enciclopedia de los Municipios gives the official reading: <strong>“reflection of the knot in the water”</strong>. The same source, and several lists of place names, record a freer one, <strong>“water of the hole”</strong> (<em>agua del agujero</em>). A third proposal starts from <em>mok’och</em> (pit, hollow) plus <em>ha’</em> (water), which arrives at the same place by another road.</p>
+<p>That second reading suits the landscape. There are no rivers here: the water is below, and you reach it through holes in the rock, whether cenotes or wells. A town called “water of the hole” in a land of wells makes perfect sense.</p>
+<blockquote><p>In Maya the name ends with a glottal stop: <em>Mocochá’</em>.</p></blockquote>
+<p>None of these translations is final. Maya town names are very old, were first written down by Spanish ears, and have been through five centuries of use. If you know another version, the one your grandparents told, say, <a href="{{ 'about#corregir' | href }}">we'd like to hear it</a>.</p>
+
+<h2>Names around here</h2>
+<p>Almost every neighbouring town keeps its Maya name. These are the meanings the sources publish; where they disagree or nobody has documented one, we say so.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Place</th><th>Meaning</th><th>Parts</th></tr></thead>
+<tbody>
+{%- for p in placenames %}
+<tr><td><strong>{{ p.name }}</strong></td><td>{{ p.meaning | t(lang) }}{% if not p.sure %} <span class="tag tag--warn">uncertain</span>{% endif %}</td><td>{{ p.parts }}</td></tr>
+{%- endfor %}
+</tbody></table></div>
+
+<h2>Is Toó named after the toh?</h2>
+<p><em>Toh</em> is the Maya name of the turquoise-browed motmot, the “clock bird” that nests in wells and cenotes and is often seen around here. It is tempting to think the village of Toó (or Toóh) is named after the bird, but we found no source that confirms it. {% tbd "If someone from Toó knows the story of the name, we want to hear it." %}</p>
+<p>More about the bird in <a href="{{ 'nature' | href }}">Nature</a>.</p>
+
+<h2>Learning Maya</h2>
+<ul>
+  <li>The Universidad Autónoma de Yucatán's <a href="https://www.mayas.uady.mx/diccionario/" rel="noopener">basic Spanish–Maya dictionary</a> (in Spanish).</li>
+  <li><a href="https://www.inali.gob.mx/" rel="noopener">INALI</a>, Mexico's National Institute of Indigenous Languages.</li>
+  <li>A few phrases to start with, in <a href="{{ 'culture#frases' | href }}">Culture and food</a>.</li>
+</ul>

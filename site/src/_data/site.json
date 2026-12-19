@@ -1,0 +1,9 @@
+{
+  "name": "Guía Mocochá",
+  "url": "https://guiamococha.mx",
+  "plaza": { "lat": 21.10626, "lon": -89.45258 },
+  "verified": "2026-12-19",
+  "contact": { "whatsapp": null, "email": null, "form": null },
+  "analytics": null,
+  "_note": "contact.* are intentionally empty (TBD, see NOTES.md). When filled, the 'get listed / send a correction' boxes show them automatically."
+}

@@ -1,0 +1,8 @@
+{%- set es = lang == "es" -%}
+<ul class="sosgrid">
+  <li><a class="soscard soscard--main" href="tel:911"><strong>911</strong><span>{{ "Emergencias" if es else "All emergencies" }}</span><small>{{ "Policía, ambulancia, bomberos y Protección Civil. Gratis, las 24 horas." if es else "Police, ambulance, fire and civil protection. Free, 24 hours. Operators mostly speak Spanish." }}</small></a></li>
+  <li><a class="soscard" href="tel:089"><strong>089</strong><span>{{ "Denuncia anónima" if es else "Anonymous tip line" }}</span><small>{{ "Para reportar un delito sin dar tu nombre." if es else "To report a crime without giving your name." }}</small></a></li>
+  <li><a class="soscard" href="tel:071"><strong>071</strong><span>CFE</span><small>{{ "Apagones, cables caídos y postes dañados." if es else "Power cuts, fallen lines and damaged poles." }}</small></a></li>
+  <li><a class="soscard" href="tel:078"><strong>078</strong><span>{{ "Ángeles Verdes" if es else "Ángeles Verdes (Green Angels)" }}</span><small>{{ "Auxilio mecánico y turístico en carreteras." if es else "Roadside and tourist assistance on highways." }}</small></a></li>
+  <li><a class="soscard" href="tel:8009112000"><strong style="font-size:1.500rem">800 911 2000</strong><span>{{ "Línea de la Vida" if es else "Línea de la Vida" }}</span><small>{{ "Apoyo emocional, crisis y adicciones. Gratis, 24 horas." if es else "Emotional support, crisis and addiction help. Free, 24 hours, in Spanish." }}</small></a></li>
+</ul>

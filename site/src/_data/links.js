@@ -1,0 +1,21 @@
+// Community and official links. `checked` = last time the URL was opened by the guide.
+const C = "2026-12-19";
+export default [
+  { cat: "community", t: { es: "Página de Facebook del Ayuntamiento", en: "Town council's Facebook page" }, u: "", d: { es: "Donde se anuncian fiestas, talleres, cortes de agua y avisos. Dirección por confirmar.", en: "Where fiestas, workshops, water cuts and notices are announced. Address to be confirmed." } },
+  { cat: "community", t: { es: "Grupos de Facebook de vecinos", en: "Neighbours' Facebook groups" }, u: "", d: { es: "Compra-venta, avisos y mascotas perdidas. Lista por confirmar.", en: "Buy-and-sell, notices and lost pets. List to be confirmed." } },
+  { cat: "gov", t: "SEGEY · Preinscripciones escolares", u: "https://preinscripciones.segey.gob.mx/", lang: "es", d: { es: "Preinscripción en línea a preescolar, primaria y secundaria públicas.", en: "Online pre-enrolment for public preschool, primary and secondary school." } },
+  { cat: "gov", t: "IMSS-Bienestar", u: "https://www.imssbienestar.gob.mx/", lang: "es", d: { es: "Atención médica gratuita para personas sin seguridad social.", en: "Free medical care for people without social security." } },
+  { cat: "gov", t: "CFE", u: "https://www.cfe.mx/", lang: "es", d: { es: "Recibo de luz, pagos y reporte de fallas (teléfono 071).", en: "Electricity bills, payments and fault reports (phone 071)." } },
+  { cat: "gov", t: { es: "Gobierno del Estado de Yucatán", en: "Yucatán state government" }, u: "https://www.yucatan.gob.mx/", lang: "es", d: { es: "Trámites y servicios estatales.", en: "State paperwork and services." } },
+  { cat: "gov", t: { es: "Congreso de Yucatán", en: "Yucatán state congress" }, u: "https://www.congresoyucatan.gob.mx/", lang: "es", d: { es: "Leyes de ingresos municipales (cuotas de predial y derechos).", en: "Municipal revenue laws (property tax and fee rates)." } },
+  { cat: "gov", t: "Instituto Nacional de Migración", u: "https://www.gob.mx/inm", lang: "es", d: { es: "Residencia temporal y permanente para extranjeros.", en: "Temporary and permanent residency for foreigners." } },
+  { cat: "gov", t: "CONAGUA · Servicio Meteorológico Nacional", u: "https://smn.conagua.gob.mx/", lang: "es", d: { es: "Pronóstico y avisos de ciclones tropicales.", en: "Forecasts and tropical cyclone warnings." } },
+  { cat: "visit", t: "Yucatán Travel", u: "https://yucatan.travel/", lang: "es/en", d: { es: "Portal oficial de turismo del estado.", en: "The state's official tourism portal." } },
+  { cat: "visit", t: "INAH · Dzibilchaltún", u: "https://lugares.inah.gob.mx/en/node/5743", lang: "es/en", d: { es: "Horarios y tarifas de la zona arqueológica.", en: "Opening hours and fees for the archaeological site." } },
+  { cat: "visit", t: "Yucatán Today", u: "https://yucatantoday.com/", lang: "es/en", d: { es: "Revista bilingüe con guías de pueblos, haciendas y fiestas.", en: "Bilingual magazine with guides to towns, haciendas and fiestas." } },
+  { cat: "learn", t: "Wikipedia · Mocochá", u: "https://es.wikipedia.org/wiki/Mococh%C3%A1", lang: "es", d: { es: "Artículo del pueblo; hay también uno del municipio.", en: "The article on the town; there is also one on the municipality." } },
+  { cat: "learn", t: "Colonial Mexico · The altarpieces of Mocochá", u: "https://colonialmexico.blogspot.com/2014/01/the-altarpieces-of-yucatan-mococha.html", lang: "en", d: { es: "La mejor descripción de la iglesia, por Richard Perry.", en: "The best description of the church, by Richard Perry." } },
+  { cat: "learn", t: "eBird · Yucatán", u: "https://ebird.org/region/MX-YUC", lang: "es/en", d: { es: "Registros de aves; Mocochá todavía no tiene sitio de observación propio.", en: "Bird records; Mocochá doesn't have its own hotspot yet." } },
+  { cat: "learn", t: "DataMéxico · Mocochá", u: "https://www.economia.gob.mx/datamexico/es/profile/geo/mococha", lang: "es/en", d: { es: "Población, economía y educación del municipio en cifras.", en: "The municipality's population, economy and education in figures." } },
+  { cat: "learn", t: "OpenStreetMap · Mocochá", u: "https://www.openstreetmap.org/#map=15/21.1066/-89.4522", lang: "es/en", d: { es: "El mapa libre: cualquiera puede agregar calles, tiendas y parques.", en: "The free map: anyone can add streets, shops and parks." } },
+].map((l) => ({ ...l, checked: C }));

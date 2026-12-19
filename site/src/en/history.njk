@@ -1,0 +1,42 @@
+---
+key: history
+title: "The history of Mocochá"
+navTitle: "History"
+description: "From the Maya province of Ceh Pech to the encomienda, the church of 1697, the henequen boom and today's municipality: the history of Mocochá, with sources."
+lead: "Five centuries on one page: land of the Pech, an encomienda, a Franciscan parish, henequen haciendas and a municipality since 1918."
+hero: iglesia-antigua
+card: iglesia-antigua
+icon: book
+blurb: "From the Ceh Pech province to the encomienda, the 1697 church and green gold."
+---
+<p>What follows is what published sources can support. Many pieces are missing, above all from the 20th century, and survive only in people's memories and in the parish and municipal archives. We list them at the end.</p>
+
+<h2>In twelve dates</h2>
+<ol class="timeline">
+{%- for e in timeline %}
+<li><span class="when">{{ e.when | t(lang) }}</span><h3>{{ e.title | t(lang) }}</h3><p>{{ e.body | t(lang) }}{% if e.link %} <a href="{{ e.link | href }}">More →</a>{% endif %}</p></li>
+{%- endfor %}
+</ol>
+
+<h2>Before the Spanish</h2>
+<p>When the conquistadors arrived, northern Yucatán was divided into chiefdoms. Mocochá lay within <strong>Ceh Pech</strong>, the province of the Pech lineage, which ran from the coast to near Mérida and had its capital at Motul. The lists of Ceh Pech towns include almost all of today's neighbours: Baca, Conkal, Ixil, Chicxulub, Yaxkukul, Motul.</p>
+<p>Archaeological remains from that time have been found on the lands of the former Tekat hacienda. For the town itself there is no published evidence of a pre-Hispanic settlement, though friars usually founded their chapels where people already lived.</p>
+
+<h2>Encomienda and mission</h2>
+<p>The Crown shared out the Maya towns as encomiendas: a Spaniard received a community's tribute and labour in exchange, in theory, for protecting and evangelising it. Mocochá's belonged to Francisco de Montejo “the Younger”, the founder of Mérida, and counted 1,680 tributaries. By 1571 it was Diego de Santillán's.</p>
+<p>Evangelisation fell to the Franciscans of <strong>Conkal</strong>, who in the late 1500s built a visiting chapel here. By 1609 “Asunción Mocochá” appears as a parish, and in the late 1600s the present church was built. That story is in <a href="{{ 'church' | href }}">The church and former convent</a>.</p>
+
+{% fig "henequen-1926", "A Yucatecan henequen field in 1926. Much of the region looked like this.", "" %}
+
+<h2>Henequen</h2>
+<p>In the second half of the 19th century the world wanted rope and sacking, and Yucatán had the plant: henequen, <em>ki</em> in Maya. Within a few decades maize fields and cattle gave way to agave as far as the eye could see, and every hacienda built its machine house, its chimney and its narrow-gauge tracks. Tekat, Toó, Carolina and Hacienda Mocochá itself date from then.</p>
+<p>The wealth was enormous and very badly shared: the labourers lived in debt to the hacienda. After the Revolution came land reform and the fields passed to the ejidos; synthetic fibre did the rest. What remains of that world are the buildings, the chimneys and the surnames. Continue in <a href="{{ 'haciendas' | href }}">Haciendas</a>.</p>
+
+<h2>What is still to be told</h2>
+<ul>
+  <li>How the Caste War (1847–1901) was lived here.</li>
+  <li>When the ejido was created and how the hacienda lands were shared out.</li>
+  <li>The end of henequen in the town, and what people lived on afterwards.</li>
+  <li>Hurricane Isidore (2002) as told by those who sat it out here.</li>
+</ul>
+<p>If your family keeps photos, papers or memories from any of those chapters, <a href="{{ 'about#corregir' | href }}">write to us</a>. The <a href="{{ 'people' | href }}">People</a> section is for exactly that.</p>

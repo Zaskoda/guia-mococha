@@ -1,0 +1,14 @@
+{# Card for a page, by key. Uses the page's own title/description/card image. #}
+{% macro pageCard(key, lang, all, routes, opts) %}
+{%- set pg = all | findKey(key, lang) -%}
+{%- set o = opts or {} -%}
+<li><article class="card" data-s="{{ routes[key].section }}">
+  {%- if pg.data.card and not o.noPhoto %}<div class="card__img">{% img pg.data.card, "(min-width: 900px) 320px, (min-width: 560px) 50vw, 100vw" %}</div>{% endif %}
+  <div class="card__body">
+    {%- if pg.data.icon and (o.noPhoto or not pg.data.card) %}{% icon pg.data.icon, "card__icon" %}{% endif %}
+    {%- if o.kicker %}<p class="card__kicker">{{ o.kicker }}</p>{% endif %}
+    <h3><a href="{{ pg.url }}">{{ pg.data.cardTitle or pg.data.navTitle or pg.data.title }}</a></h3>
+    <p>{{ pg.data.blurb or pg.data.description }}</p>
+  </div>
+</article></li>
+{% endmacro %}

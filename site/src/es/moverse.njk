@@ -1,0 +1,49 @@
+---
+key: transport
+title: "Cómo moverse: camión, taxi, coche y distancias"
+navTitle: "Cómo moverse"
+description: "Cómo llegar y moverse desde Mocochá: autobuses Mérida–Motul, taxis y apps, cómo llegar en coche y distancias desde la plaza a Mérida, el aeropuerto, Conkal, Motul y la costa."
+lead: "Con coche, todo queda cerca. Sin coche se puede, con el camión de cada hora y algo de paciencia."
+icon: bus
+card: jinete-camino
+wide: true
+blurb: "Camión a Mérida y Motul, taxis y apps, cómo llegar en coche y distancias."
+---
+<h2 class="mt0">En camión</h2>
+<p>Mocochá está sobre la carretera Mérida–Motul, y los autobuses de esa ruta paran en el centro. Según los agregadores de viajes salen más o menos <strong>cada hora</strong>, todos los días; el trayecto completo Mérida–Motul dura cerca de 1 h 10 min y cuesta entre $35 y $60.</p>
+<ul>
+  <li>{% tbd "Ubicación exacta de la parada en Mocochá." %}</li>
+  <li>{% tbd "Tarifa a Mérida y a Motul, primera y última corrida." %}</li>
+  <li>{% tbd "Línea y terminal en Mérida. Los agregadores mencionan Autobuses del Noreste y su terminal del centro." %}</li>
+</ul>
+<p>El camión acepta efectivo. Se le hace la parada con la mano y se paga al subir.</p>
+
+<h2>Taxis, mototaxis y apps</h2>
+<ul>
+  <li><strong>Dentro del pueblo:</strong> como en casi todos los pueblos de la zona, mototaxis y tricitaxis, baratos y en efectivo. {% tbd "Dónde se toman y cuánto cobran." %}</li>
+  <li><strong>Uber y DiDi</strong> operan en Mérida y traen pasaje hasta aquí sin problema. Conseguir uno <em>desde</em> Mocochá es otra historia. {% tbd "Si de verdad llegan conductores al pueblo, y si funciona inDrive." %}</li>
+  <li><strong>Taxis de confianza:</strong> lo que usa la gente es tener el teléfono de uno o dos taxistas y apartarlos, sobre todo para el aeropuerto o de madrugada. {% tbd "Sitio de taxis o conductores que quieran aparecer." %}</li>
+</ul>
+
+<h2>En coche</h2>
+<p>Desde Mérida: periférico, salida a <strong>Cholul</strong> y de ahí la carretera <strong>Mérida–Motul</strong>, sin caseta, pasando por Conkal. Desde la costa se llega por Chicxulub Pueblo o por Baca.</p>
+<ul>
+  <li><strong>Topes.</strong> En cada pueblo y a veces sin pintar. De noche, despacio.</li>
+  <li><strong>En la carretera</strong> hay ciclistas, motos, tricitaxis, caballos y perros. En lluvias, baches nuevos.</li>
+  <li><strong>Gasolina:</strong> {% tbd "Gasolinera más cercana." %}</li>
+</ul>
+
+<h2>Distancias desde la plaza</h2>
+<p>La primera columna es la distancia <strong>en línea recta</strong>, calculada desde la plaza con coordenadas de OpenStreetMap. La segunda, la distancia por carretera que midió un vecino <em>desde la orilla del pueblo</em>, donde la tenemos. Falta medirlas todas desde la plaza.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Destino</th><th>En línea recta</th><th>Por carretera</th><th>En coche</th></tr></thead>
+<tbody>
+{%- set road = {"conkal":"~9 km","merida":"~23 km","baca":"","motul":""} %}
+{%- for d in trips %}
+<tr><td><strong>{{ d.name | t(lang) }}</strong></td><td>{{ d | km | round(0) }} km</td><td>{{ road[d.id] or "—" }}</td><td>{{ d.drive | t(lang) }}</td></tr>
+{%- endfor %}
+<tr><td><strong>Periférico de Mérida</strong></td><td>—</td><td>~16 km</td><td>~20 min</td></tr>
+<tr><td><strong>Costco y Sam's (norte de Mérida)</strong></td><td>—</td><td>~24 km</td><td>~30 min</td></tr>
+<tr><td><strong>Aeropuerto de Mérida</strong></td><td>{{ {"lat":20.937,"lon":-89.6577} | km | round(0) }} km</td><td>~33 km</td><td>~45 min</td></tr>
+</tbody></table></div>
+<p>Los tiempos son estimaciones sin tráfico. A las horas pico, la entrada a Mérida por el periférico puede sumar 20 minutos.</p>

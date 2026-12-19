@@ -1,0 +1,9 @@
+{%- for g in gallery %}
+<h2{% if loop.first %} class="mt0"{% endif %}>{{ g.title | t(lang) }}</h2>
+<ul class="gallery">
+{%- for id in g.ids %}
+{%- set im = images[id] %}{% set cr = credits[im.credit] %}
+<li><figure style="margin:0"><a href="/assets/img/{{ id }}.jpg" data-lightbox data-alt="{{ im.alt[lang] }}" data-caption="{{ im.alt[lang] }} — {{ cr.short[lang] }}">{% img id, "(min-width: 900px) 350px, (min-width: 560px) 50vw, 100vw" %}</a><figcaption>{{ im.alt[lang] }}. <a class="fig__credit" href="{{ 'credits' | href(lang) }}#{{ im.credit }}">{{ cr.short[lang] }}</a></figcaption></figure></li>
+{%- endfor %}
+</ul>
+{%- endfor %}

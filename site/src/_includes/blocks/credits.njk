@@ -1,0 +1,32 @@
+{%- set es = lang == "es" -%}
+<h2 class="mt0">{{ "Fotografías" if es else "Photographs" }}</h2>
+{%- for cid, c in credits %}
+{%- set ids = [] %}
+{%- for id, im in images %}{% if im.credit == cid %}{% set ids = (ids.push(id), ids) %}{% endif %}{% endfor %}
+{%- if ids.length %}
+<section id="{{ cid }}" class="note" style="border-left-color:var(--stone-2)">
+  {%- if c.kind == "local" %}
+  <h3>{{ c.title | t(lang) }}</h3>
+  <p>{{ c.note | t(lang) }}</p>
+  {%- else %}
+  <h3>{{ c.file }}</h3>
+  <p>{{ "Autor" if es else "Author" }}: <strong>{{ c.author }}</strong>{% if c.date %} · {{ c.date.slice(0, 10) if c.date.length > 10 else c.date }}{% endif %} · {{ "Licencia" if es else "Licence" }}: {% if c.license_url %}<a href="{{ c.license_url }}" rel="noopener license">{{ c.license }}</a>{% else %}{{ ("dominio público" if es else "public domain") if c.license == "Public domain" else c.license }}{% endif %} · <a href="{{ c.source_url }}" rel="noopener">Wikimedia Commons</a>. {{ "Recortada y redimensionada para la guía." if es else "Cropped and resized for the guide." }}</p>
+  {%- endif %}
+  <p class="meta" style="font-size:.85rem;color:var(--ink-3)">{{ "Imágenes" if es else "Images" }}: {% for id in ids %}<a href="/assets/img/{{ id }}.jpg">{{ id }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</p>
+</section>
+{%- endif %}
+{%- endfor %}
+
+<h2>{{ "Mapas y datos" if es else "Maps and data" }}</h2>
+<ul>
+  <li><strong>OpenStreetMap.</strong> {{ "Mapa base, coordenadas de lugares y distancias: © colaboradores de OpenStreetMap, bajo la licencia" if es else "Base map, place coordinates and distances: © OpenStreetMap contributors, under the" }} <a href="https://www.openstreetmap.org/copyright" rel="noopener">Open Database License (ODbL)</a>.</li>
+  <li><strong>Leaflet.</strong> {{ "Biblioteca del mapa interactivo, licencia BSD de 2 cláusulas." if es else "The interactive map library, BSD 2-Clause licence." }}</li>
+  <li><strong>INEGI.</strong> {{ "Cifras de población del Censo 2020, consultadas vía DataMéxico." if es else "Population figures from the 2020 census, via DataMéxico." }}</li>
+  <li>{{ "No se usan datos de Google Maps." if es else "No Google Maps data is used." }}</li>
+</ul>
+<h2>{{ "Tipografías" if es else "Typefaces" }}</h2>
+<ul>
+  <li><strong>Fraunces</strong> ({{ "títulos" if es else "headings" }}) {{ "y" if es else "and" }} <strong>Figtree</strong> ({{ "texto" if es else "text" }}): SIL Open Font License 1.1, {{ "servidas desde este mismo sitio" if es else "served from this site itself" }}.</li>
+</ul>
+<h2>{{ "Textos" if es else "Text" }}</h2>
+<p>{{ "Los textos son originales de la guía. Las fuentes de cada dato están al pie de cada página." if es else "The text is original to the guide. Sources for each fact are listed at the foot of every page." }}</p>

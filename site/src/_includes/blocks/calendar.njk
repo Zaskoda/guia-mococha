@@ -1,0 +1,29 @@
+{%- set es = lang == "es" -%}
+<div class="wheelwrap">
+  <div>{% yearwheel events, seasons, ui.monthsShort[lang], ("El año" if es else "The year"), ("en Mocochá" if es else "in Mocochá") %}</div>
+  <div>
+    <h2 class="mt0">{{ "Cómo leer la rueda" if es else "How to read the wheel" }}</h2>
+    <p>{{ "Los meses van por fuera, con enero arriba; el mes en curso se pinta de amarillo. Los puntos son fiestas y los anillos, temporadas." if es else "Months run round the outside with January at the top; the current month is shaded yellow. Dots are fiestas and the rings are seasons." }}</p>
+    <ul class="legend">
+      <li><i style="background:#a63225;border-radius:50%"></i><span>{{ "Fiestas del pueblo (punto grande: las dos mayores)" if es else "Town fiestas (large dot: the two biggest)" }}</span></li>
+      <li><i style="background:#23508f;border-radius:50%"></i><span>{{ "Cerca de aquí" if es else "Nearby" }}</span></li>
+      {%- for s in seasons %}
+      <li><i style="background:{{ s.color }}"></i><span>{{ s.desc | t(lang) }}</span></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</div>
+
+<h2>{{ "Mes por mes" if es else "Month by month" }}</h2>
+<ul class="events">
+{%- for e in events %}
+<li class="event" id="{{ e.id }}" data-months="{{ e.months | join(' ') }}">
+  <div class="event__when">{{ e.when | t(lang) }}{% if e.whenNote %}<small>{{ e.whenNote | t(lang) }}</small>{% endif %}</div>
+  <div>
+    <h3>{{ e.name | t(lang) }} <span class="tag tag--ok" data-now-tag hidden>{{ "este mes" if es else "this month" }}</span></h3>
+    <p>{{ e.body | t(lang) }}</p>
+    <p>{% if e.confirm %}<span class="tag tag--warn">{{ "fechas por confirmar" if es else "dates to be confirmed" }}</span> {% endif %}{% if e.link %}<a href="{{ e.link | href(lang) }}">{{ "Leer más" if es else "Read more" }} →</a>{% endif %}</p>
+  </div>
+</li>
+{%- endfor %}
+</ul>

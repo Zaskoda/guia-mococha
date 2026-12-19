@@ -1,0 +1,6 @@
+{%- from "macros.njk" import pageCard -%}
+<ul class="cards">
+{%- for c in collections.all | children(cardsOf or key, lang) %}
+{{ pageCard(c.data.key, lang, collections.all, routes) }}
+{%- endfor %}
+</ul>

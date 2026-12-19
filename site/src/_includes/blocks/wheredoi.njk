@@ -1,0 +1,9 @@
+{%- for q in tasks %}
+<details class="qa" id="{{ q.id }}">
+  <summary>{% icon q.icon %}<span>{{ q.q | t(lang) }}</span></summary>
+  <div class="qa__body">
+    <p class="qa__short">{{ q.short | t(lang) }}</p>
+    {{ q.body | t(lang) | safe }}
+  </div>
+</details>
+{%- endfor %}

@@ -1,0 +1,123 @@
+<!doctype html>
+{%- set r = routes[key] if key else null -%}
+{%- set section = r.section if r else "neutral" -%}
+{%- set other = "en" if lang == "es" else "es" -%}
+{%- set canonical = (page.url | abs) -%}
+{%- set metaTitle = (title + " · " + site.name) if (key and key != "home") else title -%}
+{%- set ogImage = ("/assets/img/" + hero + ".jpg") if hero else "/assets/img/og-default.jpg" -%}
+<html lang="{{ 'es-MX' if lang == 'es' else 'en' }}" data-section="{{ section }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ metaTitle }}</title>
+<meta name="description" content="{{ description }}">
+<link rel="canonical" href="{{ canonical }}">
+{%- if r %}
+<link rel="alternate" hreflang="es" href="{{ r.es | abs }}">
+<link rel="alternate" hreflang="en" href="{{ r.en | abs }}">
+<link rel="alternate" hreflang="x-default" href="{{ r.es | abs }}">
+{%- endif %}
+{%- if noindex %}<meta name="robots" content="noindex">{% endif %}
+<meta property="og:type" content="{{ 'website' if key == 'home' else 'article' }}">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:image" content="{{ ogImage | abs }}">
+<meta property="og:locale" content="{{ 'es_MX' if lang == 'es' else 'en_US' }}">
+<meta property="og:locale:alternate" content="{{ 'en_US' if lang == 'es' else 'es_MX' }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ title }}">
+<meta name="twitter:description" content="{{ description }}">
+<meta name="twitter:image" content="{{ ogImage | abs }}">
+<meta name="theme-color" content="#f7f0e3">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css">
+{%- if extraCss %}<link rel="stylesheet" href="{{ extraCss }}">{% endif %}
+{% include "jsonld.njk" %}
+</head>
+<body>
+<a class="skip" href="#contenido">{{ ui.skip | t(lang) }}</a>
+<div class="topbar">
+  <div class="wrap topbar__in">
+    <a class="season" id="season" href="{{ 'calendar' | href(lang) }}"><span class="season__dot" aria-hidden="true"></span><span id="season-label">{{ ui.thisMonth | t(lang) }}</span></a>
+    <div class="topbar__right">
+      <nav class="lang" aria-label="{{ ui.langSwitch | t(lang) }}">
+        {%- if r %}
+        <a href="{{ r.es }}" lang="es" hreflang="es"{% if lang == 'es' %} aria-current="true"{% endif %}><abbr title="Español">ES</abbr></a>
+        <a href="{{ r.en }}" lang="en" hreflang="en"{% if lang == 'en' %} aria-current="true"{% endif %}><abbr title="English">EN</abbr></a>
+        {%- else %}
+        <a href="/" lang="es" hreflang="es">ES</a><a href="/en/" lang="en" hreflang="en">EN</a>
+        {%- endif %}
+      </nav>
+      <a class="sos" href="{{ 'emergency' | href(lang) }}">{% icon "alert" %}<span>{{ ui.emergency | t(lang) }}</span></a>
+    </div>
+  </div>
+</div>
+<header class="masthead">
+  <div class="wrap masthead__in">
+    <a class="brand" href="{{ 'home' | href(lang) }}" aria-label="{{ site.name }} — {{ ui.nav.home | t(lang) }}">
+      <span class="wordmark" aria-hidden="true"><span>M</span><span>o</span><span>c</span><span>o</span><span>c</span><span>h</span><span>á</span></span>
+      <span class="brand__sub">{{ ui.tagline | t(lang) }}</span>
+    </a>
+    <nav class="mainnav" aria-label="{{ ui.menu | t(lang) }}">
+      <ul>
+        {%- for k in ["discover","calendar","outdoors","eat","living","map"] %}
+        <li><a href="{{ k | href(lang) }}" data-s="{{ routes[k].section }}"{% if key and (key == k or (key | trail).includes(k)) %} aria-current="page"{% endif %}>{{ ui.nav[k] | t(lang) }}</a></li>
+        {%- endfor %}
+        <li><a class="mainnav__search" href="{{ 'search' | href(lang) }}" aria-label="{{ ui.search | t(lang) }}">{% icon "search" %}</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+{{ content | safe }}
+</main>
+<footer class="foot">
+  <div class="merlons" aria-hidden="true"></div>
+  <div class="foot__body">
+  <div class="wrap foot__grid">
+    <div class="foot__about">
+      <span class="wordmark wordmark--foot" aria-hidden="true"><span>M</span><span>o</span><span>c</span><span>o</span><span>c</span><span>h</span><span>á</span></span>
+      <p>{{ ui.footer.about | t(lang) }}</p>
+      <p><a class="sos sos--foot" href="{{ 'emergency' | href(lang) }}">{% icon "alert" %}<span>{{ ui.emergency | t(lang) }}</span></a></p>
+    </div>
+    <nav aria-label="{{ ui.footer.explore | t(lang) }}">
+      <h2>{{ ui.footer.explore | t(lang) }}</h2>
+      <ul>
+        {%- for k in ["discover","calendar","outdoors","family","daytrips","nature","photos"] %}
+        <li><a href="{{ k | href(lang) }}">{{ collections.all | ptitle(k, lang) }}</a></li>
+        {%- endfor %}
+      </ul>
+    </nav>
+    <nav aria-label="{{ ui.footer.practical | t(lang) }}">
+      <h2>{{ ui.footer.practical | t(lang) }}</h2>
+      <ul>
+        {%- for k in ["wheredoi","eat","stay","transport","health","utilities","realestate","map"] %}
+        <li><a href="{{ k | href(lang) }}">{{ collections.all | ptitle(k, lang) }}</a></li>
+        {%- endfor %}
+      </ul>
+    </nav>
+    <nav aria-label="{{ ui.footer.guide | t(lang) }}">
+      <h2>{{ ui.footer.guide | t(lang) }}</h2>
+      <ul>
+        {%- for k in ["about","links","credits","search"] %}
+        <li><a href="{{ k | href(lang) }}">{{ collections.all | ptitle(k, lang) }}</a></li>
+        {%- endfor %}
+        {%- if r %}<li><a href="{{ r[other] }}" lang="{{ other }}" hreflang="{{ other }}">{{ "English version" if lang == "es" else "Versión en español" }}</a></li>{% endif %}
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap foot__legal">
+    <p>© {{ buildDate.slice(0,4) }} {{ site.name }} · {{ ui.footer.osm | t(lang) }} · <a href="{{ 'credits' | href(lang) }}">{{ "Créditos de fotos y datos" if lang == "es" else "Photo and data credits" }}</a></p>
+  </div>
+  </div>
+</footer>
+<script src="/assets/js/main.js" defer></script>
+{%- if extraJs %}{% for s in extraJs %}<script src="{{ s }}" defer></script>{% endfor %}{% endif %}
+</body>
+</html>

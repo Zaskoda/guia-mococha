@@ -1,0 +1,62 @@
+---
+layout: base.njk
+---
+{%- set r = routes[key] -%}
+{%- set section = r.section -%}
+<article class="page">
+  <header class="pagehead{% if hero %} pagehead--photo{% endif %}">
+    <div class="wrap pagehead__in">
+      <div class="pagehead__text">
+        <nav class="crumbs" aria-label="{{ ui.breadcrumb | t(lang) }}">
+          <ol>
+            {%- for k in (key | trail) %}
+            {%- if not loop.last %}<li><a href="{{ k | href(lang) }}">{{ ui.nav.home | t(lang) if k == "home" else (collections.all | ptitle(k, lang)) }}</a></li>{% endif %}
+            {%- endfor %}
+          </ol>
+        </nav>
+        <p class="kicker">{{ kicker or (ui.sectionName[section] | t(lang)) }}</p>
+        <h1>{{ title }}</h1>
+        {%- if lead or description %}<p class="lead">{{ (lead or description) | safe }}</p>{% endif %}
+      </div>
+      {%- if hero %}
+      <div class="pagehead__photo"><div class="archframe">{% img hero, "(min-width: 900px) 420px, 100vw", "", true %}</div></div>
+      {%- endif %}
+    </div>
+    <div class="tileband tileband--thin" aria-hidden="true"></div>
+  </header>
+  <div class="wrap {{ 'page__wide' if wide else 'page__body' }}">
+    <div class="prose">
+{{ content | safe }}
+    </div>
+    {%- set src = sources[key] %}
+    {%- if src %}
+    <section class="sources" aria-labelledby="fuentes">
+      <h2 id="fuentes">{% icon "book" %} {{ ui.sources | t(lang) }}</h2>
+      <ul>
+        {%- for s in src %}
+        <li>{% if s.u %}<a href="{{ s.u }}" rel="noopener">{{ s.t }}</a>{% else %}{{ s.t }}{% endif %}{% if s.n %} — {{ s.n | t(lang) }}{% endif %}</li>
+        {%- endfor %}
+      </ul>
+    </section>
+    {%- endif %}
+    <p class="pagemeta">
+      <span>{{ ui.verified | t(lang) }}: <time datetime="{{ verified or site.verified }}">{{ (verified or site.verified) | fecha(lang) }}</time></span>
+      <a href="{{ 'about#corregir' | href(lang) }}">{{ ui.changed | t(lang) }} {% icon "arrow" %}</a>
+    </p>
+  </div>
+  {%- set parentKey = r.parent if (r.parent and r.parent != "home") else key -%}
+  {%- set sibs = collections.all | children(parentKey, lang) -%}
+  {%- if sibs.length and not hideSiblings %}
+  <nav class="siblings" aria-labelledby="sigue">
+    <div class="wrap">
+      <h2 id="sigue">{{ ui.also | t(lang) }}</h2>
+      <ul class="chips">
+        {%- if parentKey != key %}<li><a href="{{ parentKey | href(lang) }}">← {{ collections.all | ptitle(parentKey, lang) }}</a></li>{% endif %}
+        {%- for s in sibs %}{% if s.data.key != key %}
+        <li><a href="{{ s.url }}">{{ s.data.navTitle or s.data.title }}</a></li>
+        {%- endif %}{% endfor %}
+      </ul>
+    </div>
+  </nav>
+  {%- endif %}
+</article>

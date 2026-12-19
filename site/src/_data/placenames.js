@@ -1,0 +1,23 @@
+// Maya place names around Mocochá. Meanings as published; `sure` false = sources disagree or nobody has documented it.
+export default [
+  { name: "Mocochá", sure: true, parts: "mok’ / moc (nudo · knot) + och (sombra, reflejo · shadow, reflection) + ha’ (agua · water)",
+    meaning: { es: "«Reflejo del nudo en el agua»; lectura más libre: «agua del agujero».", en: "“Reflection of the knot in the water”; a freer reading: “water of the hole”." } },
+  { name: "Tekat", sure: false, parts: "",
+    meaning: { es: "No encontramos una etimología publicada. ¿La sabes?", en: "We found no published etymology. Do you know it?" } },
+  { name: "Toó / Toóh", sure: false, parts: "toh = momoto cejiazul · turquoise-browed motmot (?)",
+    meaning: { es: "Podría venir de toh, el pájaro reloj, pero nadie lo ha documentado.", en: "It may come from toh, the motmot, but nobody has documented it." } },
+  { name: "Baca", sure: false, parts: "bak / bec (cuerno, hueso · horn, bone) + ha’ (agua · water)",
+    meaning: { es: "«Agua en forma de cuerno» o «lugar donde se derrama el agua», según la fuente.", en: "“Horn-shaped water” or “place where the water spills”, depending on the source." } },
+  { name: "Conkal", sure: true, parts: "",
+    meaning: { es: "«Aquí se viene por veintenas».", en: "“Here one comes by the score (twenties)”." } },
+  { name: "Yaxkukul", sure: true, parts: "",
+    meaning: { es: "«Primer lugar de adoración de Dios».", en: "“First place where God was worshipped”." } },
+  { name: "Ixil", sure: true, parts: "",
+    meaning: { es: "«Lugar donde se eriza».", en: "“Place where it bristles”." } },
+  { name: "Chicxulub", sure: false, parts: "ch’ik (clavar; pulga · to stick in; flea) + xulub (cuerno · horn)",
+    meaning: { es: "«Lugar del cuerno clavado»; también se oye «pulga del diablo».", en: "“Place of the driven-in horn”; “the devil's flea” is also heard." } },
+  { name: "Motul", sure: true, parts: "",
+    meaning: { es: "Por el sacerdote maya Zac Mutul, a quien se atribuye su fundación.", en: "After the Maya priest Zac Mutul, credited with founding it." } },
+  { name: "Dzibilchaltún", sure: true, parts: "ts’íib (escritura · writing) + chaltun (laja, piedra plana · flat stone)",
+    meaning: { es: "«Donde hay escritura en las piedras planas».", en: "“Where there is writing on the flat stones”." } },
+];

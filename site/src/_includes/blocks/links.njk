@@ -1,0 +1,10 @@
+{%- set es = lang == "es" -%}
+{%- set cats = [["community", "Comunidad" if es else "Community"], ["gov", "Gobierno y trámites" if es else "Government and paperwork"], ["visit", "Para visitar" if es else "For visitors"], ["learn", "Para saber más" if es else "Learn more"]] -%}
+{%- for c in cats %}
+<h2{% if loop.first %} class="mt0"{% endif %}>{{ c[1] }}</h2>
+<ul class="linklist">
+{%- for l in links | where("cat", c[0]) %}
+<li>{% if l.u %}<a href="{{ l.u }}" rel="noopener">{{ l.t | t(lang) }}</a>{% else %}<strong>{{ l.t | t(lang) }}</strong> <span class="tbd" style="display:inline"><span class="tbd__tag">{{ "Por confirmar" if es else "To be confirmed" }}</span></span>{% endif %}{% if l.lang and not es and l.lang == "es" %} <small>({{ "in Spanish" }})</small>{% endif %}<span>{{ l.d | t(lang) }}</span></li>
+{%- endfor %}
+</ul>
+{%- endfor %}

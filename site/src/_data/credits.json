@@ -1,0 +1,214 @@
+{
+ "coleccion": {
+  "kind": "local",
+  "short": {
+   "es": "Foto: colección Guía Mocochá",
+   "en": "Photo: Guía Mocochá collection"
+  },
+  "title": {
+   "es": "Fotos de la colección de la Guía",
+   "en": "Photos from the guide's collection"
+  },
+  "note": {
+   "es": "Fotografías reunidas por el editor de la guía a partir de una fuente que autorizó su uso. El crédito individual de cada fotógrafo está por confirmar.",
+   "en": "Photographs gathered by the guide's editor from a source that allowed their use. Individual photographer credits are still to be confirmed."
+  }
+ },
+ "archivo": {
+  "kind": "local",
+  "short": {
+   "es": "Foto de archivo, autor desconocido",
+   "en": "Archive photo, author unknown"
+  },
+  "title": {
+   "es": "Fotografía antigua de la iglesia",
+   "en": "Old photograph of the church"
+  },
+  "note": {
+   "es": "Fotografía histórica de la colección de la guía; fecha, autor y procedencia por confirmar.",
+   "en": "Historic photograph from the guide's collection; date, author and provenance to be confirmed."
+  }
+ },
+ "commons-iglesia-2018": {
+  "kind": "commons",
+  "author": "1uitzilchac",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Mococh%C3%A1.jpg",
+  "file": "Iglesia de Mocochá.jpg",
+  "date": "16 December 2018 (according to Exif data)",
+  "short": {
+   "es": "Foto: 1uitzilchac · CC0 · Wikimedia Commons",
+   "en": "Photo: 1uitzilchac · CC0 · Wikimedia Commons"
+  }
+ },
+ "commons-hacienda-01": {
+  "kind": "commons",
+  "author": "Inri",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Mococh%C3%A1,_Yucat%C3%A1n_(01).jpg",
+  "file": "Mocochá, Yucatán (01).jpg",
+  "date": "2012-04-06",
+  "short": {
+   "es": "Foto: Inri · CC0 · Wikimedia Commons",
+   "en": "Photo: Inri · CC0 · Wikimedia Commons"
+  }
+ },
+ "commons-hacienda-02": {
+  "kind": "commons",
+  "author": "Inri",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Mococh%C3%A1,_Yucat%C3%A1n_(02).jpg",
+  "file": "Mocochá, Yucatán (02).jpg",
+  "date": "2012-04-06",
+  "short": {
+   "es": "Foto: Inri · CC0 · Wikimedia Commons",
+   "en": "Photo: Inri · CC0 · Wikimedia Commons"
+  }
+ },
+ "commons-ake": {
+  "kind": "commons",
+  "author": "Inri",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ruinas_de_Ak%C3%A9,_Yucat%C3%A1n_enero_2012.jpg",
+  "file": "Ruinas de Aké, Yucatán enero 2012.jpg",
+  "date": "2012-01-23",
+  "short": {
+   "es": "Foto: Inri · CC0 · Wikimedia Commons",
+   "en": "Photo: Inri · CC0 · Wikimedia Commons"
+  }
+ },
+ "commons-progreso": {
+  "kind": "commons",
+  "author": "eileenmak",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:The_pier_-_Progreso,_Yucat%C3%A1n_Feb_2026.jpg",
+  "file": "The pier - Progreso, Yucatán Feb 2026.jpg",
+  "date": "2026-02-28 10:43:04",
+  "short": {
+   "es": "Foto: eileenmak · CC BY 4.0 · Wikimedia Commons",
+   "en": "Photo: eileenmak · CC BY 4.0 · Wikimedia Commons"
+  }
+ },
+ "commons-hacienda-03": {
+  "kind": "commons",
+  "author": "Inri",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Mococh%C3%A1,_Yucat%C3%A1n_(03).jpg",
+  "file": "Mocochá, Yucatán (03).jpg",
+  "date": "2012-04-06",
+  "short": {
+   "es": "Foto: Inri · CC0 · Wikimedia Commons",
+   "en": "Photo: Inri · CC0 · Wikimedia Commons"
+  }
+ },
+ "commons-iglesia-06": {
+  "kind": "commons",
+  "author": "Inri",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Mococh%C3%A1,_Yucat%C3%A1n_(06).jpg",
+  "file": "Mocochá, Yucatán (06).jpg",
+  "date": "2012-04-15",
+  "short": {
+   "es": "Foto: Inri · CC0 · Wikimedia Commons",
+   "en": "Photo: Inri · CC0 · Wikimedia Commons"
+  }
+ },
+ "commons-toh": {
+  "kind": "commons",
+  "author": "ImagePerson",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Turquoise-browed_motmot_Eumomota_superciliosa_Yucatan_9209.jpg",
+  "file": "Turquoise-browed motmot Eumomota superciliosa Yucatan 9209.jpg",
+  "date": "2015-02-12 09:02:14",
+  "short": {
+   "es": "Foto: ImagePerson · CC BY 4.0 · Wikimedia Commons",
+   "en": "Photo: ImagePerson · CC BY 4.0 · Wikimedia Commons"
+  }
+ },
+ "commons-henequen-1926": {
+  "kind": "commons",
+  "author": "Keystone View Company",
+  "license": "Public domain",
+  "license_url": "",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Sisal_hemp_plantation,_Yucatan,_Mexico_1926_cropped.jpg",
+  "file": "Sisal hemp plantation, Yucatan, Mexico 1926 cropped.jpg",
+  "date": "1926",
+  "short": {
+   "es": "Foto: Keystone View Company, 1926 · dominio público · Wikimedia Commons",
+   "en": "Photo: Keystone View Company, 1926 · public domain · Wikimedia Commons"
+  }
+ },
+ "commons-dzibilchaltun": {
+  "kind": "commons",
+  "author": "Magister Mathematicae",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Estructuras_adyacentes_al_Templo_de_las_Siete_Mu%C3%B1ecas_-_Dzibilchalt%C3%BAn,_Yucat%C3%A1n.jpg",
+  "file": "Estructuras adyacentes al Templo de las Siete Muñecas - Dzibilchaltún, Yucatán.jpg",
+  "date": "2011-07-13",
+  "short": {
+   "es": "Foto: Magister Mathematicae · CC BY-SA 3.0 · Wikimedia Commons",
+   "en": "Photo: Magister Mathematicae · CC BY-SA 3.0 · Wikimedia Commons"
+  }
+ },
+ "commons-izamal2": {
+  "kind": "commons",
+  "author": "Eneas De Troya",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Izamal_II.jpg",
+  "file": "Izamal II.jpg",
+  "date": "2015-06-16 14:17:37",
+  "short": {
+   "es": "Foto: Eneas De Troya · CC BY 2.0 · Wikimedia Commons",
+   "en": "Photo: Eneas De Troya · CC BY 2.0 · Wikimedia Commons"
+  }
+ },
+ "commons-coati": {
+  "kind": "commons",
+  "author": "Anthony",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Nasua_narica_yucatanica.jpg",
+  "file": "Nasua narica yucatanica.jpg",
+  "date": "2019-04-04",
+  "short": {
+   "es": "Foto: Anthony · CC BY 4.0 · Wikimedia Commons",
+   "en": "Photo: Anthony · CC BY 4.0 · Wikimedia Commons"
+  }
+ },
+ "commons-iguana": {
+  "kind": "commons",
+  "author": "Maximilian Paradiz",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ctenosaura_similis_(4009444855).jpg",
+  "file": "Ctenosaura similis (4009444855).jpg",
+  "date": "2009-10-13 05:03",
+  "short": {
+   "es": "Foto: Maximilian Paradiz · CC BY 2.0 · Wikimedia Commons",
+   "en": "Photo: Maximilian Paradiz · CC BY 2.0 · Wikimedia Commons"
+  }
+ },
+ "commons-colibri": {
+  "kind": "commons",
+  "author": "Fernando Bautista",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Amazilia_rutila_8973570.jpg",
+  "file": "Amazilia rutila 8973570.jpg",
+  "date": "2017-07-05",
+  "short": {
+   "es": "Foto: Fernando Bautista · CC BY 4.0 · Wikimedia Commons",
+   "en": "Photo: Fernando Bautista · CC BY 4.0 · Wikimedia Commons"
+  }
+ }
+}

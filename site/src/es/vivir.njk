@@ -1,0 +1,35 @@
+---
+key: living
+title: "Vivir en Mocochá"
+navTitle: "Vivir aquí"
+description: "Guía práctica para vivir en Mocochá, Yucatán: servicios, agua, luz e internet, salud, transporte, clima, seguridad, terrenos y cómo es de verdad la vida en el pueblo."
+lead: "Para quien acaba de llegar, para quien lo está pensando y para quien lleva años aquí y nunca supo dónde se paga el predial."
+hero: monte-atardecer
+wide: true
+icon: house
+---
+<div class="finder" style="margin-bottom:2.5rem">
+  <div>
+    <h2 class="mt0">¿Dónde…?</h2>
+    <p>Las respuestas rápidas.</p>
+  </div>
+  <ul class="finder__list">
+    {%- for q in tasks %}
+    <li><a href="{{ ('wheredoi#' + q.id) | href }}">{% icon q.icon %}{{ q.chip | t(lang) }}</a></li>
+    {%- endfor %}
+  </ul>
+</div>
+
+<h2 class="mt0">Cómo funciona este lugar</h2>
+<p>Mocochá es un pueblo rural a media hora de una ciudad de un millón de habitantes. Eso explica casi todo: aquí hay silencio, espacio, pozo y gallinas; allá están el banco, el hospital y el súper. Quien vive bien aquí es quien acepta ese ir y venir, y quien se organiza para no depender de que todo funcione siempre.</p>
+
+{% include "blocks/childcards.njk" %}
+
+<h2>También te sirve</h2>
+<ul class="chips">
+  <li><a href="{{ 'eat' | href }}">Comer y comprar</a></li>
+  <li><a href="{{ 'emergency' | href }}">Emergencias</a></li>
+  <li><a href="{{ 'links' | href }}">Trámites y enlaces oficiales</a></li>
+  <li><a href="{{ 'map' | href }}">Mapa</a></li>
+  <li><a href="{{ 'culture' | href }}">Cultura y comida</a></li>
+</ul>

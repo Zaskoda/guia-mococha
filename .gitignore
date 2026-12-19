@@ -1,0 +1,7 @@
+node_modules/
+dist/
+
+# Kept out of the public repo: internal working notes and original photos.
+# The build does not need them; generated images live in site/src/assets/img/.
+NOTES.md
+site/photos-src/

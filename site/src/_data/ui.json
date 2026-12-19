@@ -1,0 +1,56 @@
+{
+  "skip": {"es":"Saltar al contenido","en":"Skip to content"},
+  "tagline": {"es":"Guía del pueblo · Yucatán","en":"Town guide · Yucatán"},
+  "emergency": {"es":"Emergencias · 911","en":"Emergency · 911"},
+  "menu": {"es":"Secciones","en":"Sections"},
+  "thisMonth": {"es":"Qué pasa este mes","en":"What's on this month"},
+  "langSwitch": {"es":"Idioma","en":"Language"},
+  "breadcrumb": {"es":"Estás en","en":"You are here"},
+  "sources": {"es":"Fuentes y más para leer","en":"Sources and further reading"},
+  "verified": {"es":"Última revisión","en":"Last checked"},
+  "changed": {"es":"¿Algo cambió o falta? Avísanos","en":"Something changed or missing? Tell us"},
+  "also": {"es":"Sigue por aquí","en":"Keep exploring"},
+  "search": {"es":"Buscar","en":"Search"},
+  "seeAll": {"es":"Ver todo","en":"See all"},
+  "more": {"es":"Leer más","en":"Read more"},
+  "straight": {"es":"km en línea recta desde la plaza","en":"km in a straight line from the plaza"},
+  "openMap": {"es":"Ver en OpenStreetMap","en":"View on OpenStreetMap"},
+  "unverified": {"es":"Sin verificar en persona","en":"Not yet verified in person"},
+  "nav": {
+    "home": {"es":"Inicio","en":"Home"},
+    "discover": {"es":"Conoce","en":"Discover"},
+    "calendar": {"es":"Calendario","en":"Calendar"},
+    "outdoors": {"es":"Aire libre","en":"Outdoors"},
+    "eat": {"es":"Comer y comprar","en":"Eat & shop"},
+    "living": {"es":"Vivir aquí","en":"Living here"},
+    "map": {"es":"Mapa","en":"Map"}
+  },
+  "sectionName": {
+    "home": {"es":"Inicio","en":"Home"},
+    "discover": {"es":"Conoce Mocochá","en":"Discover Mocochá"},
+    "nature": {"es":"Naturaleza","en":"Nature"},
+    "calendar": {"es":"Calendario","en":"Calendar"},
+    "outdoors": {"es":"Aire libre","en":"Outdoors"},
+    "family": {"es":"En familia","en":"Family"},
+    "living": {"es":"Vivir aquí","en":"Living here"},
+    "map": {"es":"Mapa y directorio","en":"Map & directory"},
+    "emergency": {"es":"Emergencias","en":"Emergency"},
+    "neutral": {"es":"La guía","en":"The guide"}
+  },
+  "footer": {
+    "about": {"es":"Una guía hecha por vecinos, sin cuentas ni comentarios: enlazamos a donde la comunidad ya vive. No es un sitio oficial del Ayuntamiento.","en":"A guide made by neighbours, with no accounts or comments: we link to where the community already lives. Not an official municipal website."},
+    "explore": {"es":"Explora","en":"Explore"},
+    "practical": {"es":"Lo práctico","en":"Practical"},
+    "guide": {"es":"La guía","en":"The guide"},
+    "osm": {"es":"Mapas © colaboradores de OpenStreetMap","en":"Maps © OpenStreetMap contributors"},
+    "spanishNote": {"es":"","en":""}
+  },
+  "months": {
+    "es": ["Enero","Febrero","Marzo","Abril","Mayo","Junio","Julio","Agosto","Septiembre","Octubre","Noviembre","Diciembre"],
+    "en": ["January","February","March","April","May","June","July","August","September","October","November","December"]
+  },
+  "monthsShort": {
+    "es": ["Ene","Feb","Mar","Abr","May","Jun","Jul","Ago","Sep","Oct","Nov","Dic"],
+    "en": ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]
+  }
+}

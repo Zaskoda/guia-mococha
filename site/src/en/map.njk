@@ -1,0 +1,19 @@
+---
+key: map
+title: "Map and directory of Mocochá"
+navTitle: "Map"
+description: "A map of Mocochá with the plaza, the church, the town hall, the villages, the haciendas and nearby day trips, on OpenStreetMap. Filter by type of place."
+lead: "The guide's places, as a map and as a list. Public, verified places only: private homes don't appear here."
+icon: pin
+wide: true
+extraCss: /assets/vendor/leaflet.css
+extraJs: ["/assets/vendor/leaflet.js", "/assets/js/map.js"]
+hideSiblings: true
+---
+{% include "blocks/map.njk" %}
+<div class="note">
+  <h3>Why so few points?</h3>
+  <p>This map starts out nearly empty on purpose. We don't copy data from Google Maps (its terms don't allow it, and many listings are out of date). Each business and service will be added once it is <strong>verified in person</strong> and its owner has agreed.</p>
+  <p>Want to be on it? <a href="{{ 'about#corregir' | href }}">It's free</a>. And if you'd like to improve the map for everyone, edit <a href="https://www.openstreetmap.org/#map=16/21.1066/-89.4522" rel="noopener">Mocochá on OpenStreetMap</a>: shops, schools, sports fields and streets are missing.</p>
+</div>
+<p class="meta">Base map and coordinates: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap</a> contributors, ODbL licence.</p>

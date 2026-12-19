@@ -1,0 +1,15 @@
+{%- set es = lang == "es" -%}
+<form class="searchbox" id="searchform" role="search" action="{{ 'search' | href(lang) }}" method="get" hidden>
+  <label class="visually-hidden" for="q">{{ "Buscar en la guía" if es else "Search the guide" }}</label>
+  <input type="search" id="q" name="q" placeholder="{{ 'agua, camión, fiesta, toh…' if es else 'water, bus, fiesta, toh…' }}" autocomplete="off">
+  <button class="btn btn--ink" type="submit">{{ ui.search | t(lang) }}</button>
+</form>
+<p id="searchstatus" role="status" aria-live="polite"></p>
+<ol class="results" id="results"></ol>
+<h2 id="todas">{{ "Todas las páginas" if es else "All pages" }}</h2>
+<ul class="sitemap">
+{%- for k, r in routes %}{% if k != "search" %}
+<li><a href="{{ r[lang] }}">{{ ui.nav.home | t(lang) if k == "home" else (collections.all | ptitle(k, lang)) }}</a></li>
+{%- endif %}{% endfor %}
+</ul>
+<script>window.SEARCH = { index: "/assets/search-{{ lang }}.json", none: "{{ 'Sin resultados para' if es else 'No results for' }}", n: "{{ 'resultados para' if es else 'results for' }}" };</script>

@@ -1,0 +1,35 @@
+---
+key: living
+title: "Living in Mocochá"
+navTitle: "Living here"
+description: "A practical guide to living in Mocochá, Yucatán: services, water, power and internet, health, transport, weather, safety, land, and what life in the town is really like."
+lead: "For people who have just arrived, people thinking about it, and people who have been here for years and never found out where property tax is paid."
+hero: monte-atardecer
+wide: true
+icon: house
+---
+<div class="finder" style="margin-bottom:2.5rem">
+  <div>
+    <h2 class="mt0">Where do I…?</h2>
+    <p>The quick answers.</p>
+  </div>
+  <ul class="finder__list">
+    {%- for q in tasks %}
+    <li><a href="{{ ('wheredoi#' + q.id) | href }}">{% icon q.icon %}{{ q.chip | t(lang) }}</a></li>
+    {%- endfor %}
+  </ul>
+</div>
+
+<h2 class="mt0">How this place works</h2>
+<p>Mocochá is a rural town half an hour from a city of a million people. That explains almost everything: here there is quiet, space, a well and hens; there are the bank, the hospital and the supermarket. The people who live well here are the ones who accept that back-and-forth, and who organise themselves so as not to depend on everything working all the time.</p>
+
+{% include "blocks/childcards.njk" %}
+
+<h2>Also useful</h2>
+<ul class="chips">
+  <li><a href="{{ 'eat' | href }}">Eat and shop</a></li>
+  <li><a href="{{ 'emergency' | href }}">Emergency</a></li>
+  <li><a href="{{ 'links' | href }}">Paperwork and official links</a></li>
+  <li><a href="{{ 'map' | href }}">Map</a></li>
+  <li><a href="{{ 'culture' | href }}">Culture and food</a></li>
+</ul>

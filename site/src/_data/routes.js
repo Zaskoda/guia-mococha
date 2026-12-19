@@ -1,0 +1,41 @@
+// Single source of truth for URLs in both languages.
+// key: [section, parent, es path, en path]
+const R = {
+  home:       ["home", null, "/", "/en/"],
+  discover:   ["discover", "home", "/conoce/", "/en/discover/"],
+  name:       ["discover", "discover", "/conoce/el-nombre/", "/en/discover/the-name/"],
+  history:    ["discover", "discover", "/conoce/historia/", "/en/discover/history/"],
+  church:     ["discover", "discover", "/conoce/iglesia-y-exconvento/", "/en/discover/church-and-convent/"],
+  plaza:      ["discover", "discover", "/conoce/plaza-y-centro/", "/en/discover/plaza-and-town-centre/"],
+  haciendas:  ["discover", "discover", "/conoce/haciendas/", "/en/discover/haciendas/"],
+  culture:    ["discover", "discover", "/conoce/cultura-y-comida/", "/en/discover/culture-and-food/"],
+  nature:     ["nature", "discover", "/conoce/naturaleza/", "/en/discover/nature/"],
+  people:     ["discover", "discover", "/conoce/gente/", "/en/discover/people/"],
+  calendar:   ["calendar", "home", "/calendario/", "/en/calendar/"],
+  fiesta:     ["calendar", "calendar", "/calendario/fiesta-de-agosto/", "/en/calendar/august-fiesta/"],
+  outdoors:   ["outdoors", "home", "/aire-libre/", "/en/outdoors/"],
+  trails:     ["outdoors", "outdoors", "/aire-libre/caminos-y-senderos/", "/en/outdoors/trails/"],
+  horses:     ["outdoors", "outdoors", "/aire-libre/a-caballo/", "/en/outdoors/horseback/"],
+  family:     ["family", "outdoors", "/aire-libre/en-familia/", "/en/outdoors/family/"],
+  daytrips:   ["outdoors", "outdoors", "/aire-libre/paseos-de-un-dia/", "/en/outdoors/day-trips/"],
+  eat:        ["family", "home", "/comer-y-comprar/", "/en/eat-and-shop/"],
+  stay:       ["discover", "home", "/hospedaje-y-eventos/", "/en/stay-and-celebrate/"],
+  living:     ["living", "home", "/vivir-aqui/", "/en/living-here/"],
+  wheredoi:   ["living", "living", "/vivir-aqui/donde/", "/en/living-here/where-do-i/"],
+  utilities:  ["living", "living", "/vivir-aqui/agua-luz-internet/", "/en/living-here/water-power-internet/"],
+  health:     ["living", "living", "/vivir-aqui/salud/", "/en/living-here/health/"],
+  transport:  ["living", "living", "/vivir-aqui/como-moverse/", "/en/living-here/getting-around/"],
+  climate:    ["living", "living", "/vivir-aqui/clima-y-seguridad/", "/en/living-here/weather-and-safety/"],
+  reallife:   ["living", "living", "/vivir-aqui/la-vida-real/", "/en/living-here/real-life/"],
+  realestate: ["living", "living", "/vivir-aqui/terrenos-y-desarrollos/", "/en/living-here/land-and-developments/"],
+  map:        ["map", "home", "/mapa/", "/en/map/"],
+  emergency:  ["emergency", "home", "/emergencias/", "/en/emergency/"],
+  links:      ["neutral", "home", "/enlaces/", "/en/links/"],
+  photos:     ["neutral", "home", "/fotos/", "/en/photos/"],
+  about:      ["neutral", "home", "/acerca/", "/en/about/"],
+  credits:    ["neutral", "about", "/creditos/", "/en/credits/"],
+  search:     ["neutral", "home", "/buscar/", "/en/search/"],
+};
+const routes = {};
+for (const [key, [section, parent, es, en]] of Object.entries(R)) routes[key] = { key, section, parent, es, en };
+export default routes;

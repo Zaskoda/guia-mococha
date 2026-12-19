@@ -1,0 +1,30 @@
+{%- set es = lang == "es" -%}
+{%- set types = {
+  "landmark": ("Monumentos" if es else "Landmarks"), "park": ("Plaza y parques" if es else "Plaza & parks"),
+  "service": ("Servicios" if es else "Services"), "hacienda": "Haciendas", "community": ("Comunidades" if es else "Villages"),
+  "trip": ("Paseos cercanos" if es else "Nearby trips") } -%}
+<div id="map" class="mapbox" hidden data-lat="{{ site.plaza.lat }}" data-lon="{{ site.plaza.lon }}" aria-label="{{ 'Mapa interactivo de Mocochá' if es else 'Interactive map of Mocochá' }}"></div>
+<noscript><p class="note">{{ "El mapa interactivo necesita JavaScript. Abajo está la misma información en lista, con enlaces a OpenStreetMap." if es else "The interactive map needs JavaScript. The same information is listed below, with links to OpenStreetMap." }}</p></noscript>
+<div class="filters" id="filters" hidden role="group" aria-label="{{ 'Filtrar por tipo' if es else 'Filter by type' }}">
+  <button type="button" data-f="all" aria-pressed="true">{{ "Todo" if es else "Everything" }}</button>
+  {%- for k, v in types %}<button type="button" data-f="{{ k }}" aria-pressed="false">{{ v }}</button>{% endfor %}
+</div>
+<h2 id="lugares">{{ "Lugares" if es else "Places" }}</h2>
+<ul class="dir" id="dir">
+{%- for p in places %}
+<li data-type="{{ p.type }}"{% if p.lat %} data-lat="{{ p.lat }}" data-lon="{{ p.lon }}"{% endif %} data-name="{{ p.name | t(lang) }}">
+  <span class="type">{{ types[p.type] }}</span>
+  <h3>{% if p.page %}<a href="{{ p.page | href(lang) }}">{{ p.name | t(lang) }}</a>{% else %}{{ p.name | t(lang) }}{% endif %}</h3>
+  <p>{{ p.desc | t(lang) }}</p>
+  <p class="meta">{% if p.lat %}{{ p | km | round(1) }} km {{ "de la plaza" if es else "from the plaza" }} · <a href="https://www.openstreetmap.org/?mlat={{ p.lat }}&amp;mlon={{ p.lon }}#map=17/{{ p.lat }}/{{ p.lon }}" rel="noopener">{{ ui.openMap | t(lang) }}</a>{% else %}{{ "Sin ubicación en el mapa todavía" if es else "Not on the map yet" }}{% endif %}{% if p.inPerson === false %} · <span class="tag tag--warn">{{ ui.unverified | t(lang) }}</span>{% endif %} · {{ ui.verified | t(lang) }}: {{ p.verified }}</p>
+</li>
+{%- endfor %}
+{%- for d in trips %}
+<li data-type="trip" data-lat="{{ d.lat }}" data-lon="{{ d.lon }}" data-name="{{ d.name | t(lang) }}">
+  <span class="type">{{ types.trip }}</span>
+  <h3><a href="{{ 'daytrips' | href(lang) }}">{{ d.name | t(lang) }}</a></h3>
+  <p>{{ d.why | t(lang) }}</p>
+  <p class="meta">{{ d | km | round(0) }} {{ ui.straight | t(lang) }} · <a href="https://www.openstreetmap.org/?mlat={{ d.lat }}&amp;mlon={{ d.lon }}#map=14/{{ d.lat }}/{{ d.lon }}" rel="noopener">{{ ui.openMap | t(lang) }}</a></p>
+</li>
+{%- endfor %}
+</ul>

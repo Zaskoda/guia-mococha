@@ -1,0 +1,41 @@
+---
+key: name
+title: "El nombre: ¿qué significa Mocochá?"
+navTitle: "El nombre"
+description: "Mocochá viene del maya yucateco: «reflejo del nudo en el agua» o, más libremente, «agua del agujero». Las partes de la palabra y los nombres mayas de los pueblos vecinos."
+lead: "Mocochá es una palabra maya yucateca. Su traducción más repetida es «reflejo del nudo en el agua»; la más fácil de imaginar, «agua del agujero»."
+icon: cenote
+card: atardecer-espadanas
+blurb: "«Reflejo del nudo en el agua» o «agua del agujero»: las lecturas del nombre y los topónimos mayas de la zona."
+---
+<h2>Las partes de la palabra</h2>
+<dl class="kv">
+  <dt><em>moc</em> / <em>mok’</em></dt><dd>nudo, atadura</dd>
+  <dt><em>och</em></dt><dd>sombra, reflejo</dd>
+  <dt><em>a</em> / <em>ha’</em></dt><dd>agua</dd>
+</dl>
+<p>Con esas tres piezas, la Enciclopedia de los Municipios da la lectura oficial: <strong>«reflejo del nudo en el agua»</strong>. La misma fuente y varias listas de topónimos recogen otra más libre, <strong>«agua del agujero»</strong>. Una tercera propuesta parte de <em>mok’och</em> (fosa, hoyo) más <em>ha’</em> (agua), que llega al mismo lugar por otro camino.</p>
+<p>Esa segunda lectura le queda bien al paisaje. Aquí no hay ríos: el agua está abajo, y se llega a ella por agujeros en la piedra, sean cenotes o pozos. Un pueblo llamado «agua del agujero» en una tierra de pozos tiene todo el sentido.</p>
+<blockquote><p>En maya, el nombre se pronuncia con el golpe de voz al final: <em>Mocochá’</em>.</p></blockquote>
+<p>Ninguna de estas traducciones es definitiva. Los nombres de los pueblos mayas son muy antiguos, se escribieron por primera vez con oídos españoles y han pasado por cinco siglos de uso. Si conoces otra versión, la que contaban tus abuelos, por ejemplo, <a href="{{ 'about#corregir' | href }}">nos interesa</a>.</p>
+
+<h2>Los nombres de los alrededores</h2>
+<p>Casi todos los pueblos vecinos conservan su nombre maya. Estos son los significados que publican las fuentes; donde no coinciden o nadie lo ha documentado, lo decimos.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Lugar</th><th>Significado</th><th>Partes</th></tr></thead>
+<tbody>
+{%- for p in placenames %}
+<tr><td><strong>{{ p.name }}</strong></td><td>{{ p.meaning | t(lang) }}{% if not p.sure %} <span class="tag tag--warn">dudoso</span>{% endif %}</td><td>{{ p.parts }}</td></tr>
+{%- endfor %}
+</tbody></table></div>
+
+<h2>¿Y Toó viene del toh?</h2>
+<p><em>Toh</em> es el nombre maya del momoto cejiazul, el «pájaro reloj» que anida en pozos y cenotes y que se ve seguido por aquí. Es tentador pensar que la comisaría de Toó (o Toóh) se llama así por el pájaro, pero no encontramos ninguna fuente que lo confirme. {% tbd "Si alguien de Toó sabe la historia del nombre, queremos escucharla." %}</p>
+<p>Más sobre el pájaro en <a href="{{ 'nature' | href }}">Naturaleza</a>.</p>
+
+<h2>Para aprender maya</h2>
+<ul>
+  <li><a href="https://www.mayas.uady.mx/diccionario/" rel="noopener">Diccionario básico español–maya</a> de la Universidad Autónoma de Yucatán.</li>
+  <li><a href="https://www.inali.gob.mx/" rel="noopener">INALI</a>, el Instituto Nacional de Lenguas Indígenas.</li>
+  <li>Unas cuantas frases para empezar, en <a href="{{ 'culture#frases' | href }}">Cultura y comida</a>.</li>
+</ul>

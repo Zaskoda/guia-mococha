@@ -1,0 +1,19 @@
+---
+key: map
+title: "Mapa y directorio de Mocochá"
+navTitle: "Mapa"
+description: "Mapa de Mocochá con la plaza, la iglesia, el Palacio Municipal, las comisarías, las haciendas y los paseos cercanos, sobre OpenStreetMap. Filtra por tipo de lugar."
+lead: "Los lugares de la guía, en mapa y en lista. Solo sitios públicos y verificados: aquí no aparecen casas particulares."
+icon: pin
+wide: true
+extraCss: /assets/vendor/leaflet.css
+extraJs: ["/assets/vendor/leaflet.js", "/assets/js/map.js"]
+hideSiblings: true
+---
+{% include "blocks/map.njk" %}
+<div class="note">
+  <h3>Por qué hay tan pocos puntos</h3>
+  <p>Este mapa empieza casi vacío a propósito. No copiamos datos de Google Maps (sus condiciones no lo permiten, y muchas fichas están viejas). Cada negocio y servicio se va a agregar cuando esté <strong>verificado en persona</strong> y con el visto bueno de su dueño.</p>
+  <p>¿Quieres aparecer? <a href="{{ 'about#corregir' | href }}">Es gratis</a>. Y si quieres mejorar el mapa para todos, edita <a href="https://www.openstreetmap.org/#map=16/21.1066/-89.4522" rel="noopener">Mocochá en OpenStreetMap</a>: faltan tiendas, escuelas, canchas y calles.</p>
+</div>
+<p class="meta">Mapa base y coordenadas: © colaboradores de <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap</a>, licencia ODbL.</p>
